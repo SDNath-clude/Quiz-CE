@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "exportedAt": "2026-12-17T18:11:48.771Z",
+  "exportedAt": "2026-12-17T18:53:25.944Z",
   "topics": [
     {
       "id": "mxrn7ooia1mwc",
@@ -7370,6 +7370,12 @@
           "sub": ""
         }
       ]
+    },
+    {
+      "id": "mxrx3g67rlnc3",
+      "name": "Fluid Mechanics (Gupta & Gupta)",
+      "price": 0,
+      "questions": []
     }
   ]
 }
