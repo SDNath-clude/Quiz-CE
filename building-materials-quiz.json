@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "exportedAt": "2026-12-17T16:45:12.062Z",
+  "exportedAt": "2026-12-17T17:24:58.116Z",
   "topics": [
     {
       "id": "mxkqv0vptypnz",
@@ -16,7 +16,9 @@
             "64",
             "48"
           ],
-          "ans": 1
+          "ans": 1,
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxkqv0vpkrdz9",
@@ -27,7 +29,9 @@
             "Mercury",
             "Mars"
           ],
-          "ans": 2
+          "ans": 2,
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxkqv0vpb5pcl",
@@ -38,7 +42,9 @@
             "Kolkata",
             "Chennai"
           ],
-          "ans": 1
+          "ans": 1,
+          "explanation": "",
+          "sub": ""
         }
       ]
     },
@@ -57,7 +63,8 @@
             "5.0 kg"
           ],
           "ans": 1,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6caqbqhe",
@@ -69,7 +76,8 @@
             "blending"
           ],
           "ans": 2,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6camlku7",
@@ -81,7 +89,8 @@
             "blending"
           ],
           "ans": 1,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6ca4bzts",
@@ -93,7 +102,8 @@
             "To dry it out"
           ],
           "ans": 2,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6cacqke0",
@@ -105,7 +115,8 @@
             "Sand & Silt"
           ],
           "ans": 1,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6ca2khgz",
@@ -117,7 +128,8 @@
             "Stock board"
           ],
           "ans": 0,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6cacar1b",
@@ -129,7 +141,8 @@
             "70-80%"
           ],
           "ans": 2,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6ca3qd47",
@@ -141,7 +154,8 @@
             "70-80%"
           ],
           "ans": 1,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6cabjkw1",
@@ -153,7 +167,8 @@
             "1200 to 1500°C"
           ],
           "ans": 1,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6ca9lims",
@@ -165,7 +180,8 @@
             "> 2000 kg/m³"
           ],
           "ans": 2,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6cajoa13",
@@ -177,7 +193,8 @@
             "140 kg/cm²"
           ],
           "ans": 2,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6caj4xru",
@@ -189,7 +206,8 @@
             "14 N/mm²"
           ],
           "ans": 2,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6ca3q3u4",
@@ -201,7 +219,8 @@
             "140 kg/cm²"
           ],
           "ans": 1,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6caiure6",
@@ -213,7 +232,8 @@
             "550"
           ],
           "ans": 2,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6cad9htt",
@@ -225,7 +245,8 @@
             "brittleness"
           ],
           "ans": 2,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6carsmm6",
@@ -237,7 +258,8 @@
             "none of these"
           ],
           "ans": 2,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6capy4d8",
@@ -249,7 +271,8 @@
             "improves the impermeability and durability of the brick"
           ],
           "ans": 1,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6cavqvzu",
@@ -261,7 +284,8 @@
             "brittle and weak on burning"
           ],
           "ans": 2,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6ca5010n",
@@ -273,7 +297,8 @@
             "increase impermeability"
           ],
           "ans": 2,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6ca17tly",
@@ -285,7 +310,8 @@
             "increase impermeability"
           ],
           "ans": 0,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6cacowu6",
@@ -297,7 +323,8 @@
             "magnesia"
           ],
           "ans": 0,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6caudsiq",
@@ -309,7 +336,8 @@
             "To make the brick hard and durable"
           ],
           "ans": 2,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6ca0soxz",
@@ -321,7 +349,8 @@
             "Interior face"
           ],
           "ans": 0,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6camvhxw",
@@ -333,7 +362,8 @@
             "Efflorescence"
           ],
           "ans": 0,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6cafhc6o",
@@ -345,7 +375,8 @@
             "To prevent the brick from melting"
           ],
           "ans": 1,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6calqvmb",
@@ -357,7 +388,8 @@
             "Makes the brick brittle"
           ],
           "ans": 2,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6cbbod25",
@@ -369,7 +401,8 @@
             "Be irrelevant to the brick strength"
           ],
           "ans": 2,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6cbnjkbc",
@@ -381,7 +414,8 @@
             "Soft and easily breakable"
           ],
           "ans": 3,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6cbqxo0d",
@@ -393,7 +427,8 @@
             "Kiln-rejected bricks"
           ],
           "ans": 0,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6cbcjxeh",
@@ -405,7 +440,8 @@
             "None of these"
           ],
           "ans": 2,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6cb1gr4n",
@@ -417,7 +453,8 @@
             "weathering action"
           ],
           "ans": 2,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6cb9rehi",
@@ -429,7 +466,8 @@
             "All of these"
           ],
           "ans": 2,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6cbmbnrb",
@@ -441,7 +479,8 @@
             "None of these"
           ],
           "ans": 2,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6cbrci2w",
@@ -453,7 +492,8 @@
             "Kucha bricks"
           ],
           "ans": 2,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6cbp7n8k",
@@ -465,7 +505,8 @@
             "Pillars"
           ],
           "ans": 2,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6cbs7vi6",
@@ -477,7 +518,8 @@
             "earthquake resistant buildings"
           ],
           "ans": 1,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6cbtnsfv",
@@ -489,7 +531,8 @@
             "Varnishes"
           ],
           "ans": 1,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6cbqlwme",
@@ -501,7 +544,8 @@
             "IS 3461-1966"
           ],
           "ans": 0,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6cbz9tdn",
@@ -513,7 +557,8 @@
             "25"
           ],
           "ans": 2,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6cb2e336",
@@ -525,7 +570,8 @@
             "70%"
           ],
           "ans": 2,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6cbsdbya",
@@ -537,7 +583,8 @@
             "21 cm x 11 cm x 11 cm"
           ],
           "ans": 2,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6cbz0idf",
@@ -549,7 +596,8 @@
             "19 cm x 8 cm x 8 cm"
           ],
           "ans": 1,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6cb7zwsr",
@@ -561,7 +609,8 @@
             "200 x 200 x 100"
           ],
           "ans": 2,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6cbqy69b",
@@ -573,7 +622,8 @@
             "21 cm x 11 cm x 11 cm"
           ],
           "ans": 2,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6cbfoxzd",
@@ -585,7 +635,8 @@
             "2500"
           ],
           "ans": 3,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6cbkg5bd",
@@ -597,7 +648,8 @@
             "Unburnt bricks"
           ],
           "ans": 2,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6cb8wcav",
@@ -609,7 +661,8 @@
             "20-21 kN/m³"
           ],
           "ans": 1,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6cbmtbj8",
@@ -621,7 +674,8 @@
             "15% of its saturated weight"
           ],
           "ans": 1,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6cb0zpkz",
@@ -633,7 +687,8 @@
             "22%"
           ],
           "ans": 2,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6cbyq691",
@@ -645,7 +700,8 @@
             "10-20% silica and 35-70% alumina"
           ],
           "ans": 2,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6cb36s3v",
@@ -657,7 +713,8 @@
             "50-60%"
           ],
           "ans": 3,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6cbnsm9q",
@@ -669,7 +726,8 @@
             "5-10%"
           ],
           "ans": 0,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6cb4bfq2",
@@ -681,7 +739,8 @@
             "Oxide of iron"
           ],
           "ans": 2,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6cbf9rr5",
@@ -693,7 +752,8 @@
             "7.5 N/mm²"
           ],
           "ans": 1,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6cbo3g13",
@@ -705,7 +765,8 @@
             "0.5 N/mm²"
           ],
           "ans": 0,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6cb21xa3",
@@ -717,7 +778,8 @@
             "10.5 N/mm²"
           ],
           "ans": 0,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6cbko8dh",
@@ -729,7 +791,8 @@
             "3.5 kg/mm²"
           ],
           "ans": 1,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6cbd7yab",
@@ -741,7 +804,8 @@
             "15 N/m²"
           ],
           "ans": 0,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         },
         {
           "id": "mxrkk6cbzkldu",
@@ -753,7 +817,8 @@
             "IS: 3496"
           ],
           "ans": 1,
-          "explanation": ""
+          "explanation": "",
+          "sub": ""
         }
       ]
     },
