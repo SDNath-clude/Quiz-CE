@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "exportedAt": "2026-12-17T18:10:42.444Z",
+  "exportedAt": "2026-12-17T18:11:48.771Z",
   "topics": [
     {
       "id": "mxrn7ooia1mwc",
@@ -7370,12 +7370,6 @@
           "sub": ""
         }
       ]
-    },
-    {
-      "id": "mxrvkiahdf69o",
-      "name": "Fluid Mechanics",
-      "price": 0,
-      "questions": []
     }
   ]
 }
