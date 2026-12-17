@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "exportedAt": "2026-12-17T14:31:24.626Z",
+  "exportedAt": "2026-12-17T14:32:04.226Z",
   "topics": [
     {
       "id": "mxrn7ooia1mwc",
@@ -6601,7 +6601,775 @@
       "id": "mxrnqi0s0drb4",
       "name": "Building material",
       "price": 0,
-      "questions": []
+      "questions": [
+        {
+          "id": "mxrnrck6ifv59",
+          "q": "The approximate weight of a brick is:",
+          "opts": [
+            "2.0 kg",
+            "3.2 kg",
+            "4.0 kg",
+            "5.0 kg"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck6hnj7x",
+          "q": "The process of mixing clay, water and other ingredients to make brick is called:",
+          "opts": [
+            "moulding",
+            "tempering",
+            "pugging",
+            "blending"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck6nyffj",
+          "q": "The phenomenon in which clay is made loose and any ingredient to be added to it is spread out on top and turned up and down in a vertical direction is known as:",
+          "opts": [
+            "weathering",
+            "tempering",
+            "cleaning",
+            "blending"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck6ydnsx",
+          "q": "What is the main purpose of tempering clay during brick making?",
+          "opts": [
+            "To make it hard",
+            "To remove impurities",
+            "To bring it to a proper degree of hardness and plasticity",
+            "To dry it out"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck6qxj8y",
+          "q": "The soil good for making bricks is:",
+          "opts": [
+            "Black cotton",
+            "Alluvial",
+            "Silty",
+            "Sand & Silt"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck6ru0cn",
+          "q": "The board used for providing frog in bricks is known as:",
+          "opts": [
+            "pallet board",
+            "linen board",
+            "Fibre board",
+            "Stock board"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck64mut1",
+          "q": "What is the typical range of silica content in good brick earth?",
+          "opts": [
+            "5-10%",
+            "20-35%",
+            "50-60%",
+            "70-80%"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck66xjdv",
+          "q": "The percentage of alumina in good brick earth lies between:",
+          "opts": [
+            "5-10%",
+            "20-35%",
+            "50-60%",
+            "70-80%"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck6z3cz6",
+          "q": "The temperature at which bricks are burnt varies from:",
+          "opts": [
+            "400 to 700°C",
+            "700 to 1000°C",
+            "1000 to 1200°C",
+            "1200 to 1500°C"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck675aob",
+          "q": "The weight of common brick earth varies from:",
+          "opts": [
+            "1200 to 1400 kg/m³",
+            "1400 to 1600 kg/m³",
+            "1600 to 1920 kg/m³",
+            "> 2000 kg/m³"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck6pjw7n",
+          "q": "The crushing strength of 1st Class brick should not be less than:",
+          "opts": [
+            "35 kg/cm²",
+            "70 kg/cm²",
+            "105 kg/cm²",
+            "140 kg/cm²"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck6sjy2q",
+          "q": "What is the minimum crushing strength for a first-class brick?",
+          "opts": [
+            "3.5 N/mm²",
+            "7 N/mm²",
+            "10.5 N/mm²",
+            "14 N/mm²"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck6wxxrb",
+          "q": "The minimum compressive strength of II class brick should be:",
+          "opts": [
+            "35 kg/cm²",
+            "70 kg/cm²",
+            "105 kg/cm²",
+            "140 kg/cm²"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck6eoj2c",
+          "q": "The number of bricks required per cubic meter of brick masonry is:",
+          "opts": [
+            "400",
+            "450",
+            "500",
+            "550"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck6fgq9r",
+          "q": "Excess of silica in brick earth causes:",
+          "opts": [
+            "loss of cohesion",
+            "impermeability",
+            "Cracking or warping on drying",
+            "brittleness"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck6aty35",
+          "q": "The impurity not desirable in the soil used for brick formation is:",
+          "opts": [
+            "alkali",
+            "kankar",
+            "both (a) & (b)",
+            "none of these"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck6hb9r1",
+          "q": "Excess of silica in the clay:",
+          "opts": [
+            "makes the brick brittle and weak",
+            "makes the brick crack and warp on drying",
+            "changes the colour of the brick from red to yellow",
+            "improves the impermeability and durability of the brick"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck6deeao",
+          "q": "If excess of silica is present in bricks, it makes the bricks:",
+          "opts": [
+            "warp",
+            "melt on burning",
+            "Cracking on drying",
+            "brittle and weak on burning"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck6w23yn",
+          "q": "Lime is mixed to brick earth to:",
+          "opts": [
+            "impart plasticity",
+            "increase durability",
+            "prevent shrinkage",
+            "increase impermeability"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck6kitqw",
+          "q": "The main function of alumina in brick earth is to:",
+          "opts": [
+            "import plasticity",
+            "increase durability",
+            "prevent shrinkage",
+            "increase impermeability"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck6v5d6m",
+          "q": "Red colour is imparted to bricks due to:",
+          "opts": [
+            "iron oxide",
+            "lime",
+            "silica",
+            "magnesia"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck6e59l3",
+          "q": "What is the function of lime in brick earth?",
+          "opts": [
+            "To make the brick brittle",
+            "To cause the brick to melt during firing",
+            "To prevent shrinkage",
+            "To make the brick hard and durable"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck6unfr3",
+          "q": "In brick masonry, the frog of the brick is generally kept:",
+          "opts": [
+            "Top face",
+            "Bottom face",
+            "Exposed face",
+            "Interior face"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck6yfs61",
+          "q": "Swelling of the bricks is known as the:",
+          "opts": [
+            "Bloating",
+            "Lamination",
+            "Chuffs",
+            "Efflorescence"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck66ck44",
+          "q": "What is the primary function of alumina in brick earth?",
+          "opts": [
+            "To make the brick brittle",
+            "To import plasticity for moulding",
+            "To increase the brick's durability",
+            "To prevent the brick from melting"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck63jhhs",
+          "q": "What is the effect of excess iron oxide in brick earth?",
+          "opts": [
+            "Makes the brick yellow",
+            "Makes the brick red",
+            "Makes the brick dark blue or blackish",
+            "Makes the brick brittle"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck61ox1c",
+          "q": "In brick masonry, the mortar strength should ideally:",
+          "opts": [
+            "Be much higher than the brick strength",
+            "Be much lower than the brick strength",
+            "Match the brick strength",
+            "Be irrelevant to the brick strength"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck6sm56y",
+          "q": "Which of the following is NOT a desirable property of a good brick?",
+          "opts": [
+            "Uniform shape and size",
+            "Free from cracks and flaws",
+            "A clear ringing sound when struck",
+            "Soft and easily breakable"
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck695dnh",
+          "q": "Which type of brick is known for its strength, durability, and good appearance, making it suitable for load-bearing walls and pavements?",
+          "opts": [
+            "First-class bricks",
+            "Second-class bricks",
+            "Third-class bricks",
+            "Kiln-rejected bricks"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck6mduwn",
+          "q": "The bricks used for lining of furnaces are:",
+          "opts": [
+            "Under burnt bricks",
+            "Over burnt bricks",
+            "Refractory bricks",
+            "None of these"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck61dk0h",
+          "q": "Refractory bricks are generally used to resist ______.",
+          "opts": [
+            "chemical action",
+            "dampness",
+            "high temperature",
+            "weathering action"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck6r1dbz",
+          "q": "Fire bricks should be laid in:",
+          "opts": [
+            "Lime mortar",
+            "Fire cement mortar",
+            "Fire clay mortar",
+            "All of these"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck6egbo2",
+          "q": "Fire bricks are used to:",
+          "opts": [
+            "reflect heat",
+            "increase heat flow",
+            "decrease heat flow",
+            "None of these"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck6i9o26",
+          "q": "What is the name for bricks that are over-burnt and obtained from the inner portion of the kiln?",
+          "opts": [
+            "Pale bricks",
+            "Body bricks",
+            "Clinker bricks",
+            "Kucha bricks"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck6oib9g",
+          "q": "Bullnose bricks are not used in:",
+          "opts": [
+            "Walls",
+            "Rounding off sharp corners",
+            "Arches",
+            "Pillars"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck6gk8tz",
+          "q": "Hollow bricks are used for:",
+          "opts": [
+            "ornamental designs",
+            "thermal insulation",
+            "reduction in cost",
+            "earthquake resistant buildings"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck6zwyhy",
+          "q": "Which of the following is burnt in the Hoffman's kiln during the process of manufacturing?",
+          "opts": [
+            "Bitumen",
+            "Brick",
+            "Clinker",
+            "Varnishes"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck6eqieo",
+          "q": "The dimension for special shape of clay bricks are given in:",
+          "opts": [
+            "IS 1464-1969",
+            "IS 6165-1971",
+            "IS 3951-1975",
+            "IS 3461-1966"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck6eswup",
+          "q": "For checking the length of bricks as Indian standards, how many bricks are to be taken?",
+          "opts": [
+            "10",
+            "15",
+            "20",
+            "25"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck62hobg",
+          "q": "Clay and silt content in a good brick earth be at least:",
+          "opts": [
+            "20%",
+            "50%",
+            "35%",
+            "70%"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck6wmryr",
+          "q": "The standard size of modular brick is:",
+          "opts": [
+            "18 cm x 18 cm x 18 cm",
+            "19 cm x 9 cm x 9 cm",
+            "20 cm x 10 cm x 10 cm",
+            "21 cm x 11 cm x 11 cm"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck66o3v9",
+          "q": "The standard size of brick for masonry work is:",
+          "opts": [
+            "18 cm x 8 cm x 8 cm",
+            "19 cm x 9 cm x 9 cm",
+            "18 cm x 9 cm x 9 cm",
+            "19 cm x 8 cm x 8 cm"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck61hmmb",
+          "q": "Which of the following represents the nominal size (mm) of a modular brick?",
+          "opts": [
+            "100 x 100 x 100",
+            "100 x 100 x 50",
+            "200 x 100 x 100",
+            "200 x 200 x 100"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck6bm6f8",
+          "q": "From the following, what is the standard size of a modular building brick as per IS 1077-1992?",
+          "opts": [
+            "18 cm x 18 cm x 18 cm",
+            "19 cm x 9 cm x 9 cm",
+            "20 cm x 10 cm x 10 cm",
+            "21 cm x 11 cm x 11 cm"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck6w9nos",
+          "q": "Calculate the number of bricks required for a 5 cubic meter brick wall.",
+          "opts": [
+            "250",
+            "600",
+            "1500",
+            "2500"
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck68t0z2",
+          "q": "Which of the following brick is suitable for high class brick masonry?",
+          "opts": [
+            "Bullnose brick",
+            "Jhama bricks",
+            "Modular bricks",
+            "Unburnt bricks"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck62faky",
+          "q": "Unit weight of brick work is about:",
+          "opts": [
+            "17-18 kN/m³",
+            "18-19 kN/m³",
+            "19-20 kN/m³",
+            "20-21 kN/m³"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck64mqrg",
+          "q": "The water absorption for good bricks should not be more than:",
+          "opts": [
+            "10% of its dry weight",
+            "15% of its dry weight",
+            "10% of its saturated weight",
+            "15% of its saturated weight"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck6scq8s",
+          "q": "The water absorption of Class I brick after 24 hours of immersion in water should not exceed ______ of self weight.",
+          "opts": [
+            "15%",
+            "18%",
+            "20%",
+            "22%"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck6c9lmm",
+          "q": "Clay bricks are made of earth having:",
+          "opts": [
+            "nearly equal proportion of Silica and Alumina",
+            "nearly equal proportion of Alumina, Silica and lime",
+            "35-70% silica and 10-20% alumina",
+            "10-20% silica and 35-70% alumina"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck6hoxpj",
+          "q": "What is the percentage of silica in a good quality brick earth?",
+          "opts": [
+            "20-30%",
+            "30-40%",
+            "40-50%",
+            "50-60%"
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck6l908u",
+          "q": "Good brick earth should contain ______ of alumina.",
+          "opts": [
+            "20-30%",
+            "35-40%",
+            "15%",
+            "5-10%"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck6g9hef",
+          "q": "Which of the following constituents is maximum in percentage in a good brick earth?",
+          "opts": [
+            "Alumina",
+            "Magnesia",
+            "Silica",
+            "Oxide of iron"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck6yqw3f",
+          "q": "The crushing strength of first Class brick is:",
+          "opts": [
+            "3 N/mm²",
+            "10.5 N/mm²",
+            "5.5 N/mm²",
+            "7.5 N/mm²"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck6jadi7",
+          "q": "The compressive strength of common building bricks should not be less than:",
+          "opts": [
+            "3.5 N/mm²",
+            "2.5 N/mm²",
+            "1.5 N/mm²",
+            "0.5 N/mm²"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck6sa761",
+          "q": "As per the IS 2185 (Part I): 2005, what is the minimum average compressive strength for open and closed cavity load bearing masonry units?",
+          "opts": [
+            "3.5 N/mm²",
+            "5.5 N/mm²",
+            "7.5 N/mm²",
+            "10.5 N/mm²"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck6q8u1j",
+          "q": "The minimum average compressive strength of common burnt clay brick of class 3.5 as per IS 1077:1992 is:",
+          "opts": [
+            "3.5 N/cm²",
+            "3.5 N/mm²",
+            "3.5 kg/cm²",
+            "3.5 kg/mm²"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck6hdil9",
+          "q": "According to IS 1077:1992, the average compressive strength of burnt clay bricks with class designation 15 is:",
+          "opts": [
+            "15 N/mm²",
+            "15 kN/mm²",
+            "15 kg/cm²",
+            "15 N/m²"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": ""
+        },
+        {
+          "id": "mxrnrck62f1de",
+          "q": "Strength based classification of brick is made on the basis of:",
+          "opts": [
+            "IS: 3101",
+            "IS: 3102",
+            "IS: 3495",
+            "IS: 3496"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": ""
+        }
+      ]
     }
   ]
 }
