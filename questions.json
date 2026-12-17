@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "exportedAt": "2026-12-17T17:53:11.766Z",
+  "exportedAt": "2026-12-17T17:53:43.393Z",
   "topics": [
     {
       "id": "mxrn7ooia1mwc",
@@ -7377,6 +7377,7 @@
       "price": 0,
       "questions": [
         {
+          "id": "mxruxurhffzhs",
           "q": "Pascal-second is the unit of",
           "opts": [
             "pressure",
@@ -7386,10 +7387,10 @@
           ],
           "ans": 2,
           "explanation": "",
-          "id": "mxruxurhffzhs",
           "sub": ""
         },
         {
+          "id": "mxruxurhuse1o",
           "q": "An ideal fluid is",
           "opts": [
             "one which obeys Newton's law of viscosity",
@@ -7399,10 +7400,10 @@
           ],
           "ans": 1,
           "explanation": "",
-          "id": "mxruxurhuse1o",
           "sub": ""
         },
         {
+          "id": "mxruxurhzdvkf",
           "q": "Newton's law of viscosity relates",
           "opts": [
             "intensity of pressure and rate of angular deformation",
@@ -7412,10 +7413,10 @@
           ],
           "ans": 1,
           "explanation": "",
-          "id": "mxruxurhzdvkf",
           "sub": ""
         },
         {
+          "id": "mxruxurhkc1vm",
           "q": "Surface tension of water",
           "opts": [
             "increases with decrease in temperature",
@@ -7425,10 +7426,10 @@
           ],
           "ans": 0,
           "explanation": "",
-          "id": "mxruxurhkc1vm",
           "sub": ""
         },
         {
+          "id": "mxruxurhml458",
           "q": "One kilo-Pascal is equivalent to",
           "opts": [
             "1000 N/m²",
@@ -7438,10 +7439,10 @@
           ],
           "ans": 1,
           "explanation": "",
-          "id": "mxruxurhml458",
           "sub": ""
         },
         {
+          "id": "mxruxurhzsivv",
           "q": "If a liquid has greater cohesion than adhesion with the solid, then the liquid in the capillary tube will",
           "opts": [
             "rise with concave surface upward",
@@ -7451,10 +7452,10 @@
           ],
           "ans": 3,
           "explanation": "",
-          "id": "mxruxurhzsivv",
           "sub": ""
         },
         {
+          "id": "mxruxurhyy8e8",
           "q": "For a vertical semi-circular plate, submerged in a homogenous liquid with its diameter 'd' at the free surface, the depth of centre of pressure from the free surface is",
           "opts": [
             "3πd / 32",
@@ -7464,10 +7465,10 @@
           ],
           "ans": 0,
           "explanation": "",
-          "id": "mxruxurhyy8e8",
           "sub": ""
         },
         {
+          "id": "mxruxurhxstdy",
           "q": "The pressure intensity is same in all directions at a point",
           "opts": [
             "only when fluid is frictionless and incompressible",
@@ -7477,10 +7478,10 @@
           ],
           "ans": 3,
           "explanation": "",
-          "id": "mxruxurhxstdy",
           "sub": ""
         },
         {
+          "id": "mxruxurh5x18u",
           "q": "An open tank contains 1 m deep water with 50 cm depth of oil of specific gravity 0.8 above it. The intensity of pressure at the bottom of tank will be",
           "opts": [
             "4 kN/m²",
@@ -7490,10 +7491,10 @@
           ],
           "ans": 3,
           "explanation": "",
-          "id": "mxruxurh5x18u",
           "sub": ""
         },
         {
+          "id": "mxruxurhqg1wk",
           "q": "Centre of buoyancy always",
           "opts": [
             "coincides with the centre of gravity",
@@ -7503,10 +7504,10 @@
           ],
           "ans": 1,
           "explanation": "",
-          "id": "mxruxurhqg1wk",
           "sub": ""
         },
         {
+          "id": "mxruxurhusweo",
           "q": "If the weight of a body immersed in a fluid exceeds the buoyant force, then the body will",
           "opts": [
             "rise until its weight equals the buoyant force",
@@ -7516,10 +7517,10 @@
           ],
           "ans": 1,
           "explanation": "",
-          "id": "mxruxurhusweo",
           "sub": ""
         },
         {
+          "id": "mxruxurhpfb7r",
           "q": "The point in the immersed body through which the resultant pressure of the liquid may be taken to act is known as",
           "opts": [
             "centre of gravity",
@@ -7529,10 +7530,10 @@
           ],
           "ans": 2,
           "explanation": "",
-          "id": "mxruxurhpfb7r",
           "sub": ""
         },
         {
+          "id": "mxruxurheil8r",
           "q": "If a vessel containing liquid moves downward with a constant acceleration equal to 'g', then",
           "opts": [
             "the pressure throughout the liquid mass is atmospheric",
@@ -7542,10 +7543,10 @@
           ],
           "ans": 0,
           "explanation": "",
-          "id": "mxruxurheil8r",
           "sub": ""
         },
         {
+          "id": "mxruxurhn8hih",
           "q": "When a liquid rotates at a constant angular velocity about a vertical axis as a rigid body, the pressure intensity varies",
           "opts": [
             "linearly with radial distance",
@@ -7555,10 +7556,10 @@
           ],
           "ans": 2,
           "explanation": "",
-          "id": "mxruxurhn8hih",
           "sub": ""
         },
         {
+          "id": "mxruxurhkjtsx",
           "q": "An open cubical tank of 2 m side is filled with water. If the tank is rotated with acceleration such that half of the water spills out, then the acceleration is equal to",
           "opts": [
             "g / 3",
@@ -7568,10 +7569,10 @@
           ],
           "ans": 3,
           "explanation": "",
-          "id": "mxruxurhkjtsx",
           "sub": ""
         },
         {
+          "id": "mxruxurh0x7fp",
           "q": "A right circular cylinder open at the top filled with liquid and rotated about vertical axis at such a speed that half liquid spills out, then the pressure intensity at the centre of bottom is [CS 93, ES 97]",
           "opts": [
             "zero",
@@ -7581,10 +7582,10 @@
           ],
           "ans": 0,
           "explanation": "",
-          "id": "mxruxurh0x7fp",
           "sub": ""
         },
         {
+          "id": "mxruxurhy8p59",
           "q": "The horizontal component of force on a curved surface is equal to the",
           "opts": [
             "product of pressure intensity at its centroid and area",
@@ -7594,10 +7595,10 @@
           ],
           "ans": 1,
           "explanation": "",
-          "id": "mxruxurhy8p59",
           "sub": ""
         },
         {
+          "id": "mxruxurh0vdv5",
           "q": "A closed tank containing water is moving in a horizontal direction along a straight line at a constant speed. The tank also contains a steel ball and a bubble of air. If the tank is decelerated horizontally, then i) the ball will move to the front ii) the bubble will move to the front iii) the ball will move to the rear iv) the bubble will move to the rear Find out which of the above statements are correct?",
           "opts": [
             "(i) and (ii)",
@@ -7607,10 +7608,10 @@
           ],
           "ans": 1,
           "explanation": "",
-          "id": "mxruxurh0vdv5",
           "sub": ""
         },
         {
+          "id": "mxruxurh1zy92",
           "q": "The eddy viscosity for turbulent flow is",
           "opts": [
             "a function of temperature only",
@@ -7620,10 +7621,10 @@
           ],
           "ans": 2,
           "explanation": "",
-          "id": "mxruxurh1zy92",
           "sub": ""
         },
         {
+          "id": "mxruxurhgxy54",
           "q": "The equation (p/w) + (v²/2g) + z = constant is based on the following assumptions regarding the flow of fluid:",
           "opts": [
             "steady, frictionless, incompressible and along a streamline",
@@ -7633,10 +7634,10 @@
           ],
           "ans": 0,
           "explanation": "",
-          "id": "mxruxurhgxy54",
           "sub": ""
         },
         {
+          "id": "mxruxurhwdrrt",
           "q": "When the velocity distribution is uniform over the cross-section, the correction factor for momentum is",
           "opts": [
             "0",
@@ -7646,10 +7647,10 @@
           ],
           "ans": 1,
           "explanation": "",
-          "id": "mxruxurhwdrrt",
           "sub": ""
         },
         {
+          "id": "mxruxurhlf12o",
           "q": "The continuity equation ρ₁V₁A₁ = ρ₂V₂A₂ is based on the following assumption regarding flow of fluid (where ρ₁ and ρ₂ are mass densities)",
           "opts": [
             "steady flow",
@@ -7659,10 +7660,10 @@
           ],
           "ans": 0,
           "explanation": "",
-          "id": "mxruxurhlf12o",
           "sub": ""
         },
         {
+          "id": "mxruxurhifai5",
           "q": "The motion of air mass in a tornado is a",
           "opts": [
             "free vortex motion",
@@ -7672,10 +7673,10 @@
           ],
           "ans": 3,
           "explanation": "",
-          "id": "mxruxurhifai5",
           "sub": ""
         },
         {
+          "id": "mxruxurh53e5p",
           "q": "In a forced vortex motion, the velocity of flow is",
           "opts": [
             "directly proportional to its radial distance from axis of rotation",
@@ -7685,10 +7686,10 @@
           ],
           "ans": 0,
           "explanation": "",
-          "id": "mxruxurh53e5p",
           "sub": ""
         },
         {
+          "id": "mxruxurhlqbkx",
           "q": "Stream lines and path lines always coincide in case of",
           "opts": [
             "steady flow",
@@ -7698,10 +7699,10 @@
           ],
           "ans": 0,
           "explanation": "",
-          "id": "mxruxurhlqbkx",
           "sub": ""
         },
         {
+          "id": "mxruxurh0dwkv",
           "q": "The kinetic energy correction factor is",
           "opts": [
             "applied to continuity equation",
@@ -7711,10 +7712,10 @@
           ],
           "ans": 2,
           "explanation": "",
-          "id": "mxruxurh0dwkv",
           "sub": ""
         },
         {
+          "id": "mxruxurhfebig",
           "q": "The momentum correction factor for the velocity distribution shown in Fig. 1.1 (linear profile from 0 to u₀ over depth y₀) is",
           "opts": [
             "1/3",
@@ -7724,10 +7725,10 @@
           ],
           "ans": 2,
           "explanation": "",
-          "id": "mxruxurhfebig",
           "sub": ""
         },
         {
+          "id": "mxruxurhncbag",
           "q": "Equation of continuity is based on the principle of conservation of",
           "opts": [
             "mass",
@@ -7737,10 +7738,10 @@
           ],
           "ans": 0,
           "explanation": "",
-          "id": "mxruxurhncbag",
           "sub": ""
         },
         {
+          "id": "mxruxurh6o6ym",
           "q": "In steady flow of a fluid, the total acceleration of any fluid particle",
           "opts": [
             "can be zero",
@@ -7750,10 +7751,10 @@
           ],
           "ans": 0,
           "explanation": "",
-          "id": "mxruxurh6o6ym",
           "sub": ""
         },
         {
+          "id": "mxruxurh7768n",
           "q": "The pitot tube is used to measure",
           "opts": [
             "velocity at stagnation point",
@@ -7763,10 +7764,10 @@
           ],
           "ans": 1,
           "explanation": "",
-          "id": "mxruxurh7768n",
           "sub": ""
         },
         {
+          "id": "mxruxurhbbtdi",
           "q": "Which of the following is used to measure the discharge?",
           "opts": [
             "current meter",
@@ -7776,10 +7777,10 @@
           ],
           "ans": 1,
           "explanation": "",
-          "id": "mxruxurhbbtdi",
           "sub": ""
         },
         {
+          "id": "mxruxurh3qcry",
           "q": "The energy loss in orifice flow is given by (where w is coefficient of velocity and H is head on orifice)",
           "opts": [
             "H(1 - w²)",
@@ -7789,10 +7790,10 @@
           ],
           "ans": 0,
           "explanation": "",
-          "id": "mxruxurh3qcry",
           "sub": ""
         },
         {
+          "id": "mxruxurhrpegt",
           "q": "Select the incorrect statement.",
           "opts": [
             "The pressure intensity at vena contracta is atmospheric.",
@@ -7802,10 +7803,10 @@
           ],
           "ans": 1,
           "explanation": "",
-          "id": "mxruxurhrpegt",
           "sub": ""
         },
         {
+          "id": "mxruxurhav4o3",
           "q": "Size of a venturimeter is specified by",
           "opts": [
             "pipe diameter",
@@ -7815,10 +7816,10 @@
           ],
           "ans": 3,
           "explanation": "",
-          "id": "mxruxurhav4o3",
           "sub": ""
         },
         {
+          "id": "mxruxurhmeitp",
           "q": "Due to each end contraction, the discharge of rectangular sharp crested weir is reduced by",
           "opts": [
             "5%",
@@ -7828,10 +7829,10 @@
           ],
           "ans": 1,
           "explanation": "",
-          "id": "mxruxurhmeitp",
           "sub": ""
         },
         {
+          "id": "mxruxurh790fd",
           "q": "The discharge through a V-notch varies as (where H is head)",
           "opts": [
             "H^(1/2)",
@@ -7841,10 +7842,10 @@
           ],
           "ans": 2,
           "explanation": "",
-          "id": "mxruxurh790fd",
           "sub": ""
         },
         {
+          "id": "mxruxurhl0z0o",
           "q": "The pressure at the summit of a syphon is",
           "opts": [
             "equal to atmospheric",
@@ -7854,10 +7855,10 @@
           ],
           "ans": 2,
           "explanation": "",
-          "id": "mxruxurhl0z0o",
           "sub": ""
         },
         {
+          "id": "mxruxurh4ueu2",
           "q": "Δψ between two stream lines represents",
           "opts": [
             "velocity",
@@ -7867,10 +7868,10 @@
           ],
           "ans": 1,
           "explanation": "",
-          "id": "mxruxurh4ueu2",
           "sub": ""
         },
         {
+          "id": "mxruxurhjakhp",
           "q": "Coefficient of velocity for Borda's mouth-piece running full is",
           "opts": [
             "0.611",
@@ -7880,10 +7881,10 @@
           ],
           "ans": 1,
           "explanation": "",
-          "id": "mxruxurhjakhp",
           "sub": ""
         },
         {
+          "id": "mxruxurhpsqvn",
           "q": "Coefficient of discharge for a totally submerged orifice as compared to that for an orifice discharging free is",
           "opts": [
             "slightly less",
@@ -7893,10 +7894,10 @@
           ],
           "ans": 0,
           "explanation": "",
-          "id": "mxruxurhpsqvn",
           "sub": ""
         },
         {
+          "id": "mxruxurhjmtpg",
           "q": "The major loss of energy in long pipes is due to",
           "opts": [
             "sudden enlargement",
@@ -7906,10 +7907,10 @@
           ],
           "ans": 3,
           "explanation": "",
-          "id": "mxruxurhjmtpg",
           "sub": ""
         },
         {
+          "id": "mxruxurh8ri68",
           "q": "Coefficient of contraction for an external cylindrical mouthpiece is",
           "opts": [
             "1.00",
@@ -7919,10 +7920,10 @@
           ],
           "ans": 0,
           "explanation": "",
-          "id": "mxruxurh8ri68",
           "sub": ""
         },
         {
+          "id": "mxruxurh9qjk6",
           "q": "Which of the following has highest coefficient of discharge?",
           "opts": [
             "sharp edged orifice",
@@ -7932,10 +7933,10 @@
           ],
           "ans": 1,
           "explanation": "",
-          "id": "mxruxurh9qjk6",
           "sub": ""
         },
         {
+          "id": "mxruxurh9f3vv",
           "q": "In a Sutro weir, the discharge is proportional to (where H is head)",
           "opts": [
             "H^(1/2)",
@@ -7945,10 +7946,10 @@
           ],
           "ans": 3,
           "explanation": "",
-          "id": "mxruxurh9f3vv",
           "sub": ""
         },
         {
+          "id": "mxruxurh1h8b2",
           "q": "The discharge over a broad crested weir is maximum when the depth of flow is (where H is the available head)",
           "opts": [
             "H/3",
@@ -7958,10 +7959,10 @@
           ],
           "ans": 3,
           "explanation": "",
-          "id": "mxruxurh1h8b2",
           "sub": ""
         },
         {
+          "id": "mxruxurhrh0ht",
           "q": "The ratio of maximum velocity to average velocity for steady flow between fixed parallel plates is",
           "opts": [
             "2/3",
@@ -7971,10 +7972,10 @@
           ],
           "ans": 2,
           "explanation": "",
-          "id": "mxruxurhrh0ht",
           "sub": ""
         },
         {
+          "id": "mxruxurh24txb",
           "q": "The shear stress distribution for a fluid flowing in between the parallel plates, both at rest, is",
           "opts": [
             "constant over the cross section",
@@ -7984,10 +7985,10 @@
           ],
           "ans": 2,
           "explanation": "",
-          "id": "mxruxurh24txb",
           "sub": ""
         },
         {
+          "id": "mxruxurhji8yf",
           "q": "If x is the distance from leading edge, then the boundary layer thickness in laminar flow varies as [CS 93]",
           "opts": [
             "x^(1/2)",
@@ -7997,10 +7998,10 @@
           ],
           "ans": 0,
           "explanation": "",
-          "id": "mxruxurhji8yf",
           "sub": ""
         },
         {
+          "id": "mxruxurhddatz",
           "q": "Stanton diagram is a",
           "opts": [
             "log-log plot of friction factor against Reynolds number",
@@ -8010,10 +8011,10 @@
           ],
           "ans": 0,
           "explanation": "",
-          "id": "mxruxurhddatz",
           "sub": ""
         },
         {
+          "id": "mxruxurh5h86l",
           "q": "The depth 'd' below the free surface at which the point velocity is equal to the average velocity of flow for a uniform laminar flow with a free surface, will be (where D is the depth of flow)",
           "opts": [
             "0.423 D",
@@ -8023,10 +8024,10 @@
           ],
           "ans": 1,
           "explanation": "",
-          "id": "mxruxurh5h86l",
           "sub": ""
         },
         {
+          "id": "mxruxurh41g6y",
           "q": "When an ideal fluid flows past a sphere,",
           "opts": [
             "highest intensity of pressure occurs around the circumference at right angles to flow",
@@ -8036,10 +8037,10 @@
           ],
           "ans": 3,
           "explanation": "",
-          "id": "mxruxurh41g6y",
           "sub": ""
         },
         {
+          "id": "mxruxurhmcbem",
           "q": "With the same cross-sectional area and immersed in same turbulent flow, the largest total drag will be on",
           "opts": [
             "a circular disc or plate held normal to flow",
@@ -8049,10 +8050,10 @@
           ],
           "ans": 0,
           "explanation": "",
-          "id": "mxruxurhmcbem",
           "sub": ""
         },
         {
+          "id": "mxruxurh8ntx3",
           "q": "In which of the following the friction drag is generally larger than pressure drag?",
           "opts": [
             "a circular disc or plate held normal to flow",
@@ -8062,10 +8063,10 @@
           ],
           "ans": 3,
           "explanation": "",
-          "id": "mxruxurh8ntx3",
           "sub": ""
         },
         {
+          "id": "mxruxurh0gdx3",
           "q": "For hydro-dynamically smooth boundary, the friction coefficient for turbulent flow is",
           "opts": [
             "constant",
@@ -8075,10 +8076,10 @@
           ],
           "ans": 1,
           "explanation": "",
-          "id": "mxruxurh0gdx3",
           "sub": ""
         },
         {
+          "id": "mxruxurhf7cmg",
           "q": "Separation of flow occurs when",
           "opts": [
             "the pressure intensity reaches a minimum",
@@ -8088,10 +8089,10 @@
           ],
           "ans": 2,
           "explanation": "",
-          "id": "mxruxurhf7cmg",
           "sub": ""
         },
         {
+          "id": "mxruxurhxlczn",
           "q": "The loss of energy due to sudden enlargement is given by (where A₁, v₁ are area of cross-section and velocity at entry and A₂, v₂ are area of cross-section and velocity at exit) [CS 93, 96, 98]",
           "opts": [
             "(v₂² / 2g)(A₂/A₁ - 1)²",
@@ -8101,10 +8102,10 @@
           ],
           "ans": 0,
           "explanation": "",
-          "id": "mxruxurhxlczn",
           "sub": ""
         },
         {
+          "id": "mxruxurhprh53",
           "q": "The Prandtl mixing length is",
           "opts": [
             "zero at the pipe wall",
@@ -8114,10 +8115,10 @@
           ],
           "ans": 0,
           "explanation": "",
-          "id": "mxruxurhprh53",
           "sub": ""
         },
         {
+          "id": "mxruxurh8ub8i",
           "q": "The losses are more in",
           "opts": [
             "laminar flow",
@@ -8127,10 +8128,10 @@
           ],
           "ans": 2,
           "explanation": "",
-          "id": "mxruxurh8ub8i",
           "sub": ""
         },
         {
+          "id": "mxruxurhl9zyw",
           "q": "The wake",
           "opts": [
             "always occurs before a separation point",
@@ -8140,10 +8141,10 @@
           ],
           "ans": 1,
           "explanation": "",
-          "id": "mxruxurhl9zyw",
           "sub": ""
         },
         {
+          "id": "mxruxurhytc4m",
           "q": "The speed of a pressure wave through a pipe depends upon",
           "opts": [
             "the length of pipe",
@@ -8153,10 +8154,10 @@
           ],
           "ans": 2,
           "explanation": "",
-          "id": "mxruxurhytc4m",
           "sub": ""
         },
         {
+          "id": "mxruxurh8zdyr",
           "q": "If the speed of pressure wave is v₀ and pipe length is L, rapid closure occurs when time of closure is",
           "opts": [
             "less than 2L/v₀",
@@ -8167,7 +8168,6 @@
           ],
           "ans": 0,
           "explanation": "",
-          "id": "mxruxurh8zdyr",
           "sub": ""
         }
       ]
