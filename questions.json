@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "exportedAt": "2026-12-17T14:10:17.358Z",
+  "exportedAt": "2026-12-17T14:10:48.413Z",
   "topics": [
     {
       "id": "mxrm4ft8drerh",
@@ -780,7 +780,6456 @@
       "id": "mxrmzca5e8qp0",
       "name": "RCC",
       "price": 0,
-      "questions": []
+      "questions": [
+        {
+          "id": "mxrn00piyek57",
+          "q": "The modulus of rupture of concrete gives:",
+          "opts": [
+            "The direct tensile strength of the concrete",
+            "The direct compressive strength of the concrete",
+            "The tensile strength of the concrete in bending",
+            "The characteristic strength of concrete"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pity9of",
+          "q": "The yield stress of a twisted bar (corrugated bar), as compared to an ordinary mild steel bar, is nearly:",
+          "opts": [
+            "50% more",
+            "25% more",
+            "50% less",
+            "25% less"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00piql3m8",
+          "q": "The ratio of direct tensile strength to compressive strength of concrete is taken as:",
+          "opts": [
+            "0.05",
+            "0.15",
+            "0.25",
+            "0.35"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pigb16b",
+          "q": "The split tensile strength of M15 grade concrete, expressed as a percentage of its compressive strength, is:",
+          "opts": [
+            "10 to 15%",
+            "15 to 20%",
+            "20 to 25%",
+            "25 to 30%"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pit60vm",
+          "q": "Compared to mild steel plain bars, high yield strength deformed bars are:",
+          "opts": [
+            "Less ductile but more strong",
+            "More ductile but less strong",
+            "More ductile and strong",
+            "None"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00piben5c",
+          "q": "The ratio of 7-day and 28-day cube strength is:",
+          "opts": [
+            "0.5",
+            "0.60",
+            "0.75",
+            "0.85"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pi7xk67",
+          "q": "Compared to 15 cm cube strength, 10 cm cube strength is:",
+          "opts": [
+            "Less",
+            "More",
+            "Equal",
+            "None"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjdmwvk",
+          "q": "As the cube size increases, the strength of concrete reduces due to:",
+          "opts": [
+            "Increase in slenderness ratio",
+            "Chances of more weak spots",
+            "Inferior compaction",
+            "None of the above"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjvrsjd",
+          "q": "Approximate value of shrinkage strain of concrete is:",
+          "opts": [
+            "3 × 10⁻³",
+            "3 × 10⁻⁴",
+            "0.0035",
+            "0.002"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjl2t8t",
+          "q": "High yield strength deformed bars have a:",
+          "opts": [
+            "Definite yield value",
+            "Chemical composition different from mild steel",
+            "Percentage elongation less than that of mild steel",
+            "Percentage elongation more than that of mild steel"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjgmr6e",
+          "q": "Minimum grade of concrete for water tanks is:",
+          "opts": [
+            "M15",
+            "M20",
+            "M25",
+            "M30"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj4ve54",
+          "q": "Minimum grade of concrete for reinforced structure constructed along a sea coast or coastal area is:",
+          "opts": [
+            "M15",
+            "M20",
+            "M25",
+            "M30"
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjpdpdg",
+          "q": "Tensile strength of concrete is measured by:",
+          "opts": [
+            "Direct tension test in the universal testing machine",
+            "Applying compressive load along the diameter of the cylinder",
+            "Applying third point load on a prism",
+            "Applying tensile load along the diameter of the cylinder"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjftbbn",
+          "q": "Direct tensile strength is performed by:",
+          "opts": [
+            "Cylinder splitting test",
+            "Surface area test",
+            "Fineness modulus tests",
+            "Pull out test"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjlecv5",
+          "q": "Bond between concrete and steel is determined by:",
+          "opts": [
+            "Cylinder splitting test",
+            "Surface area test",
+            "Fineness modulus tests",
+            "Pull out test"
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjy6his",
+          "q": "Fineness of cement is determined by:",
+          "opts": [
+            "Cylinder splitting test",
+            "Surface area test",
+            "Fineness modulus tests",
+            "Pull out test"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjubdjs",
+          "q": "Workability is measured by:",
+          "opts": [
+            "Cylinder splitting test",
+            "Vee-bee test",
+            "Fineness modulus tests",
+            "Pull out test"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pju9u9x",
+          "q": "A concrete cube of 15 cm and a cylinder of 15 cm height are tested for compressive strength. The compressive strength of the cube compared to the cylinder will be:",
+          "opts": [
+            "Higher",
+            "Lower",
+            "Equal",
+            "Difficult to access"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjpvup6",
+          "q": "Concrete strength determined from 150 mm × 150 mm height cylinders, as compared to 150 mm × 300 mm height cylinder, is:",
+          "opts": [
+            "More",
+            "Less",
+            "Equal",
+            "Varies"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj9g7ej",
+          "q": "The flexural strength of M30 concrete as per IS 456-2000 is:",
+          "opts": [
+            "3.83 MPa",
+            "5.47 MPa",
+            "21.23 MPa",
+            "30 MPa"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj7yo1p",
+          "q": "The flexural strength of M25 concrete as per IS 456-2000 is:",
+          "opts": [
+            "3.83 MPa",
+            "5.47 MPa",
+            "2.8 MPa",
+            "3.5 MPa"
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj8t5p0",
+          "q": "According to IS 456-2000, the modulus of elasticity of concrete Ec (in MPa) can be expressed as:",
+          "opts": [
+            "Ec = 5700√fck",
+            "Ec = 5000√fck",
+            "Ec = 5700 fck",
+            "Ec = 5000 fck"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj5k6mb",
+          "q": "In M7.5 nominal mix concrete, if the quantity of water used per 50 kg of cement is 45 kg, then the water used for M15 concrete for the same workability will be:",
+          "opts": [
+            "Less than 45 kg",
+            "Equal to 45 kg",
+            "Greater than 45 kg",
+            "Quantity of water has no relation with the grade of concrete"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjwowdf",
+          "q": "The maximum distance between expansion joints in concrete structures as per IS 456-2000 is:",
+          "opts": [
+            "20 m",
+            "30 m",
+            "45 m",
+            "60 m"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj6w9m1",
+          "q": "The minimum quantity of cement per meter cube of reinforced concrete for mild exposure is:",
+          "opts": [
+            "150 kg",
+            "250 kg",
+            "350 kg",
+            "300 kg"
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjp2iaf",
+          "q": "The mean strength of the group of four non-overlapping consecutive cubes, for M25 grade concrete, should not be less than:",
+          "opts": [
+            "28.3 MPa",
+            "25 MPa",
+            "33.24 MPa",
+            "29 MPa"
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj71gui",
+          "q": "The environment exposure condition of concrete buried under aggressive sub-soil is classified as:",
+          "opts": [
+            "Moderate",
+            "Severe",
+            "Very severe",
+            "Extreme"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjgyubv",
+          "q": "The compressive strength of 33 grade cement at 7 days should not be less than:",
+          "opts": [
+            "110 kg/cm²",
+            "175 kg/cm²",
+            "220 kg/cm²",
+            "275 kg/cm²"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj7t4zh",
+          "q": "The effective modulus of concrete (which of the following) is:",
+          "opts": [
+            "Ec/(1 + θ)",
+            "Ec/(1 + 2θ)",
+            "Ec/(1 + 3θ)",
+            "Ec/(1 + 5θ)"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjqwfai",
+          "q": "Maximum area of tension reinforcement in a rectangular beam of size b and D (overall depth) shall not exceed:",
+          "opts": [
+            "0.4 bD",
+            "0.3 bD",
+            "0.04 bD",
+            "0.02 bD"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjav398",
+          "q": "Minimum tension reinforcement of Fe 500 steel in a 250 mm wide beam of 400 mm effective depth is:",
+          "opts": [
+            "150 mm²",
+            "170 mm²",
+            "180 mm²",
+            "120 mm²"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjas4zd",
+          "q": "IS 456-2000 permits maximum redistribution of _ _ _ _ of moments:",
+          "opts": [
+            "15%",
+            "25%",
+            "30%",
+            "45%"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjpmxlk",
+          "q": "Maximum limit imposed by IS 456-2000 in the redistribution of moment in a statically indeterminate beam is:",
+          "opts": [
+            "10%",
+            "20%",
+            "30%",
+            "40%"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjkqttr",
+          "q": "Cover for longitudinal reinforcement in a beam with 32 mm bars and 10 mm stirrups should not be less than:",
+          "opts": [
+            "25 mm",
+            "32 mm",
+            "35 mm",
+            "40 mm"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjehyg9",
+          "q": "The main reinforcement in an RCC cantilever beam is placed at:",
+          "opts": [
+            "Top face along the span",
+            "Bottom face along the width",
+            "Top face perpendicular to width",
+            "Bottom face perpendicular to width"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjjtkny",
+          "q": "Minimum tension steel in an RC beam needs to be provided to:",
+          "opts": [
+            "Prevent sudden failure",
+            "Arrest crack width",
+            "Control excessive deflection",
+            "Prevent surface hair cracks"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjl98uq",
+          "q": "The purpose of providing a certain minimum cover to reinforcements is to:",
+          "opts": [
+            "Have better bond between steel and concrete",
+            "Prevent corrosion, fire hazard and other adverse environmental effects",
+            "Both a and b",
+            "None of these"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjeso6v",
+          "q": "The acceptable limit for the safety and serviceability requirements before failure occurs is called:",
+          "opts": [
+            "Breaking point",
+            "Failure point",
+            "Limit state",
+            "Ductility"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjsxr1e",
+          "q": "The maximum strain in the tension reinforcement in the section at failure shall not be less than:",
+          "opts": [
+            "0.002 + (0.87 fy / Es)",
+            "0.0035 + (fy / 1.5 Es)",
+            "0.0035 + (fy / 1.5 Es)",
+            "0.002 + (0.85 Es / fy)"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjpzbp4",
+          "q": "The design strength of steel in limit state design is:",
+          "opts": [
+            "fy / 1.5",
+            "fy / 0.87",
+            "0.87 fy",
+            "0.27 fy"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj4e4s9",
+          "q": "A simply supported beam carries a working live load of 2.5 kN/m and a dead load of 3.5 kN/m. The design load for limit state of collapse in kN/m is:",
+          "opts": [
+            "9",
+            "6",
+            "7.2",
+            "12"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj6bsle",
+          "q": "For steel of grade Fe 500, the value of xu max / d is:",
+          "opts": [
+            "0.48",
+            "0.46",
+            "0.53",
+            "0.43"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjlgm4r",
+          "q": "The partial safety factor to be used in the limit state of deflection is:",
+          "opts": [
+            "1.2",
+            "1.5",
+            "1.0",
+            "0.8"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjxy0wj",
+          "q": "The partial safety factor for steel in limit state of serviceability is:",
+          "opts": [
+            "1.2",
+            "1.5",
+            "1.0",
+            "0.8"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjcmcrc",
+          "q": "Under limit state design, the partial safety factor for steel is:",
+          "opts": [
+            "1.50",
+            "1.15",
+            "1.00",
+            "0.87"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjxzb0h",
+          "q": "In limit state design, the design load for the RC structure, for avoiding limit state of collapse under the given combination, is:",
+          "opts": [
+            "0.9 DL + 1.5 WL",
+            "1.5 DL + 1.5 WL",
+            "1.5 DL + 1.5 WL + 1.5 EL",
+            "1.2 DL + 1.2 LL + 1.2 WL"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjjnt35",
+          "q": "In LSM of columns, the partial safety factor applied to steel and concrete are:",
+          "opts": [
+            "1.15 for concrete and 1.5 for steel",
+            "1.15 for both concrete and steel",
+            "1.5 for concrete and 1.15 for steel",
+            "None of these"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj2maca",
+          "q": "The stress-strain curve of the concrete as per IS 456-2000 is:",
+          "opts": [
+            "A perfect straight line up to failure",
+            "Straight line up to 0.002 strain and then parabolic up to failure",
+            "Parabolic up to 0.002 strain and then uniform up to failure",
+            "Linear up to 0.002 strain and uniform up to failure"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjsrort",
+          "q": "The characteristic strength of the concrete is:",
+          "opts": [
+            "Higher than the average cube strength",
+            "Lower than the average cube strength",
+            "Same as the average cube strength",
+            "Higher than 90% of the average cube strength"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjezndn",
+          "q": "If the characteristic strength of concrete fck is defined as the strength below which not more than 5% test results are expected to fall, the expression for fck in terms of mean strength fm and standard deviation S is:",
+          "opts": [
+            "fm − 0.1645 S",
+            "fm − 1.645 S",
+            "fm − 1.645 S",
+            "fm + 1.645 S"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjc7s6i",
+          "q": "In LSM, the characteristic load is defined as the mean load plus k times the deviation. If the characteristic load is not to exceed only 5% times the expected life, the value of k is:",
+          "opts": [
+            "1.5",
+            "0.72",
+            "1.64",
+            "None"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjas493",
+          "q": "The centroid of compressive force from the extreme compression fibre in limit state design lies at a distance of:",
+          "opts": [
+            "0.367 xu",
+            "0.416 xu",
+            "0.446 xu",
+            "0.573 xu"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjbhnuk",
+          "q": "In limit state design of concrete for flexure, the area of stress block is taken as:",
+          "opts": [
+            "0.36 fck xu",
+            "0.41 fck xu",
+            "0.446 fck xu",
+            "0.53 fck xu"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pju7z1t",
+          "q": "In limit state design, the limiting depth of neutral axis for M15 and Fe 250 is:",
+          "opts": [
+            "0.53 d",
+            "0.48 d",
+            "0.45 d",
+            "0.43 d"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj3aydg",
+          "q": "According to IS 456-2000, the maximum depth of stress block for balanced section of a beam of effective depth d for mild steel reinforcement is:",
+          "opts": [
+            "0.43 d",
+            "0.53 d",
+            "0.68 d",
+            "0.48 d"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjqwxvb",
+          "q": "The lever arm in limit state design is:",
+          "opts": [
+            "d − 0.446 xu",
+            "d − 0.87 xu",
+            "d − 0.36 xu",
+            "d − 0.416 xu"
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjpxavj",
+          "q": "If xu/d is greater than the limiting value for a section, the section is designed as:",
+          "opts": [
+            "Under reinforced section",
+            "Over reinforced section",
+            "Redesigned",
+            "Balanced section"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj346x7",
+          "q": "In a singly reinforced beam, when maximum compressive stress in concrete and maximum stress in steel reach their permissible values simultaneously, the section is called:",
+          "opts": [
+            "Under reinforced section",
+            "Over reinforced section",
+            "Economic section",
+            "Balanced section"
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjps9z0",
+          "q": "Balanced section is that in which the maximum stresses in steel and concrete simultaneously attain the:",
+          "opts": [
+            "Design stress",
+            "Ultimate stress",
+            "Yield stress",
+            "Breaking stress"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjp8dl1",
+          "q": "Why is the design of an RC section as an over-reinforced section undesirable?",
+          "opts": [
+            "It consumes more concrete",
+            "It undergoes high strains",
+            "It fails suddenly",
+            "Its appearance is not good"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjksclu",
+          "q": "An under-reinforced section is: 1. Deeper 2. Stiffer 3. Can undergo larger deflection at failure Which statements are correct?",
+          "opts": [
+            "1, 2 & 3",
+            "1 & 2",
+            "1 & 3",
+            "2 only"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjs7ofx",
+          "q": "In an under-reinforced concrete beam: 1. Actual depth of NA is less than the critical depth of NA 2. Concrete reached ultimate stress prior to steel reaching the ultimate stress 3. Moment of resistance is less than that of balanced section 4. Lever arm of resisting couple is less than the balanced section Which statements are correct?",
+          "opts": [
+            "1 & 2",
+            "1 & 3",
+            "2, 3 & 4",
+            "1 & 4"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjbotu0",
+          "q": "The partial safety factor for steel in limit state for serviceability is:",
+          "opts": [
+            "1.2",
+            "1.5",
+            "1.0",
+            "0.8"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjzh3z8",
+          "q": "Which of the following is not a limit state of serviceability?",
+          "opts": [
+            "Deflection",
+            "Cracking",
+            "Torsion",
+            "Durability"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj8k2wh",
+          "q": "In LSM of concrete structures, the strain distribution is assumed to be:",
+          "opts": [
+            "Linear",
+            "Non-linear",
+            "Parabolic",
+            "Parabolic and rectangular"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjj046p",
+          "q": "The shape of idealised stress-strain curve for concrete prescribed by IS 456 is:",
+          "opts": [
+            "Rectangular",
+            "Parabolic",
+            "Rectangular-parabola",
+            "None"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjihib5",
+          "q": "In WSM and LSM of RCC: 1. Plane section remains plane after bending 2. The tensile strength of concrete is ignored Which statements are correct?",
+          "opts": [
+            "1 alone",
+            "2 alone",
+            "Both 1 and 2",
+            "None"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjloj8e",
+          "q": "The limiting strain in concrete in limit state of collapse (flexure) is taken as:",
+          "opts": [
+            "(fy / 1.15 Es) + 0.002",
+            "0.002",
+            "0.0035",
+            "0.0003"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjaam8k",
+          "q": "One of the assumptions in limit state design of collapse (flexure) is that the maximum strain in concrete at outermost compression fibre is:",
+          "opts": [
+            "0.002",
+            "0.003",
+            "0.0035",
+            "0.0003"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjuhag4",
+          "q": "The maximum strain in the tension reinforcement at failure, when designed for the limit state of collapse, should be:",
+          "opts": [
+            "0.0035 and 0.0038",
+            "0.002 and 0.0018",
+            "0.0035 and 0.0041",
+            "0.002 and 0.0031"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjp9a4p",
+          "q": "If fck and fy are the compressive strength of concrete and yield stress of steel, and Es is the modulus of elasticity of steel, the ultimate flexural strain in concrete can be taken as:",
+          "opts": [
+            "fck / 1000",
+            "(0.87 fy / 1.15 Es) + 0.002",
+            "0.0035",
+            "0.002"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjici1o",
+          "q": "The maximum strains in extreme compression fibre of concrete and in tension reinforcement (Fe 415, Es = 200 kN/mm²) in a balanced section at limit state of flexure are respectively:",
+          "opts": [
+            "≥ (fy / 1.15 Es) + 0.002",
+            "< (fy / 1.15 Es) + 0.002",
+            "Exactly equal to (fy / 1.15 Es) + 0.002",
+            "0.002"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjsc01x",
+          "q": "In limit state design, under-reinforced section is one in which:",
+          "opts": [
+            "Tensile strain in steel reaches yield value while maximum compressive strain in concrete is less than its ultimate crushing strain",
+            "Maximum tensile stress in steel reaches its permissible value while maximum compressive stress in concrete is less than its permissible value",
+            "Maximum compressive strain in concrete reaches the ultimate crushing value while tensile stress in steel is less than its yield value",
+            "Maximum compressive stress in concrete reaches its permissible value while tensile stress in steel is less than its permissible value"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjliwp3",
+          "q": "Consider the statements: 1. The limit state of collapse is defined as the acceptable limit for the stresses in the materials 2. Limit state method is one that ensures adequate safety of structure against collapse 3. In the limit state design method, actual stresses developed at collapse differ considerably from the theoretical values Which statements are correct?",
+          "opts": [
+            "1 & 2",
+            "1 & 3",
+            "2 & 3",
+            "None"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjqo6hy",
+          "q": "In a singly reinforced beam for over reinforced section of WSM: 1. The lever arm will be less than that for a balanced section 2. The maximum stress developed in concrete would be equal to allowable stress 3. The maximum stress developed in steel would be equal to allowable stress Which statements are correct?",
+          "opts": [
+            "1 & 2",
+            "1 & 3",
+            "2 & 3",
+            "1, 2 & 3"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj66s2r",
+          "q": "If the value of xu/d is less than the limiting value, the moment of resistance M.R is given by:",
+          "opts": [
+            "MR = 0.87 (Ast / fck) [d − 0.466 xu ]",
+            "MR = 0.87 (fck / fy) [d − 0.466 xu ]",
+            "MR = 0.87 fy Ast [d − 0.416 xu ]",
+            "MR = 0.36 fy Ast [d − 0.416 xu ]"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjnpsmb",
+          "q": "The limiting moment of resistance of a singly reinforced rectangular beam with M20 concrete and HYSD steel of grade Fe 415 is:",
+          "opts": [
+            "1.498 bd²",
+            "2.676 bd²",
+            "2.996 bd²",
+            "2.776 bd²"
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj4y5ma",
+          "q": "For a beam reinforced with steel of fy = 250 N/mm², the limiting percentage of steel is given by:",
+          "opts": [
+            "21.93 fck/fy",
+            "19.87 fck/fy",
+            "19.03 fck/fy",
+            "None of these"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjzu5sq",
+          "q": "In an RCC beam of breadth b and overall depth D exceeding 750 mm, the side face reinforcement required and the allowable area of maximum tension reinforcement shall be respectively:",
+          "opts": [
+            "0.2% and 0.02 bD",
+            "0.3% and 0.03 bD",
+            "0.1% and 0.04 bD",
+            "0.4% and 0.01 bD"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pji3xx8",
+          "q": "Pick the correct pair of grade of steel and limiting percentage pt:",
+          "opts": [
+            "Fe 250: 21.93 fck/fy",
+            "Fe 415: 19.86 fck/fy",
+            "Fe 500: 19.03 fck/fy",
+            "All are correct"
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj5jafw",
+          "q": "The maximum area of tension reinforcement in a rectangular beam of size b and D shall not exceed:",
+          "opts": [
+            "0.4 bD",
+            "0.3 bD",
+            "0.04 bD",
+            "0.02 bD"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj2yvgb",
+          "q": "The minimum tension reinforcement of Fe 500 steel in a 250 mm wide beam of 400 mm effective depth is:",
+          "opts": [
+            "150 mm²",
+            "170 mm²",
+            "180 mm²",
+            "120 mm²"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjbko4i",
+          "q": "Maximum limit imposed by IS 456-2000 on redistribution of moment in a statically indeterminate beam is:",
+          "opts": [
+            "10%",
+            "20%",
+            "30%",
+            "40%"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjgq8ob",
+          "q": "A doubly reinforced beam is recommended when:",
+          "opts": [
+            "Depth of the beam is restricted",
+            "Breadth of the beam is restricted",
+            "Depth and breadth are both restricted",
+            "Shear is very high"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj4umob",
+          "q": "Doubly reinforced beams have: 1. More ductility 2. Resistance against stress reversal 3. Shock resistance",
+          "opts": [
+            "1 & 2",
+            "1 & 3",
+            "2 & 3",
+            "All of the above"
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjm4vbg",
+          "q": "A doubly reinforced beam is considered less economical because:",
+          "opts": [
+            "Tensile steel required is more than that of a balanced section",
+            "Compressive steel is under stressed",
+            "Shear reinforcement is more",
+            "Concrete is not stressed to its full value"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjogmi8",
+          "q": "The assumption in the steel beam theory of doubly reinforced beams is:",
+          "opts": [
+            "Only steel bars will resist tension",
+            "Only concrete resists tension",
+            "Stress in tension equal to stress in compressive steel",
+            "Both concrete and steel will resist compression"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pja78rk",
+          "q": "Doubly reinforced rectangular beams are designed in certain instances among the following: 1. Supports of continuous T-beams 2. Beams subjected to reversal of stresses 3. Members subjected to impact Which statements are correct?",
+          "opts": [
+            "1 only",
+            "1 & 2",
+            "3 only",
+            "1 & 3"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjkiwhm",
+          "q": "Deflections of doubly reinforced beams are _ _ _ _ compared to singly reinforced beams of same depth:",
+          "opts": [
+            "More",
+            "Less",
+            "Equal",
+            "None"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjgjoja",
+          "q": "In limit state method, stress in compression steel is based on:",
+          "opts": [
+            "Modular ratio × stress in concrete at its level",
+            "Strain in concrete at its level",
+            "Either of the above",
+            "None of the above"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj2no57",
+          "q": "If Fe 415 steel is used, the maximum stress in compression depends upon (in LSD method):",
+          "opts": [
+            "Modular ratio and strain in concrete",
+            "Strain in concrete at its level",
+            "Stress in concrete at its level and modular ratio",
+            "None of the above"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjg7vpk",
+          "q": "Which statement about over-reinforced beam is incorrect?",
+          "opts": [
+            "It is a primary compression failure",
+            "These fail at large curvature compared to under-reinforced beam",
+            "Lever arm of a section is same compared to balanced section",
+            "Being subjected to brittle and sudden failure, not recommended by IS 456"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjghihx",
+          "q": "The maximum stress in compression steel, if mild steel is used, is:",
+          "opts": [
+            "0.87 fy",
+            "Less than 0.87 fy",
+            "fy",
+            "0.67 fy"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjhjuk4",
+          "q": "The maximum strain in concrete at the level of compression steel of a doubly reinforced beam is:",
+          "opts": [
+            "0.002 (1 − d′/xu)",
+            "0.0035 (1 − d′/xu)",
+            "0.002",
+            "0.0035"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj5qdcg",
+          "q": "As the value of (d′/d) increases, the stress in compression steel for Fe 415 bars:",
+          "opts": [
+            "Increases",
+            "Decreases",
+            "Can't say",
+            "Remains same"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjt9q8g",
+          "q": "A doubly reinforced beam is preferred when:",
+          "opts": [
+            "Depth is restricted due to head room",
+            "There is a chance for stress reversal along the length of the beam",
+            "Both (a) and (b) are correct",
+            "None of the above"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjngg5y",
+          "q": "By over-reinforcing the section in tension, the moment of resistance of a singly reinforced beam can be increased by not more than:",
+          "opts": [
+            "30%",
+            "25%",
+            "20%",
+            "36%"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjqv5no",
+          "q": "In a doubly reinforced beam, the allowable stress in compression steel is:",
+          "opts": [
+            "Equal to σst",
+            "Greater than σst",
+            "Less than σst",
+            "Not related to permissible concrete compressive stress"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj1s7en",
+          "q": "Modified modulus ratio for compression zone is:",
+          "opts": [
+            "Equal to m",
+            "1.5 times m",
+            "2 times m",
+            "5 times m"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjg5ad5",
+          "q": "Equivalent area of steel in compression is:",
+          "opts": [
+            "(1.5m − 1) Asc",
+            "mc · Asc",
+            "m Ast",
+            "σst / m"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjhaeii",
+          "q": "Transformed area of tension steel is equal to:",
+          "opts": [
+            "(1.5m − 1) Asc",
+            "1.5m · Asc",
+            "m Ast",
+            "σst / m"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjqm8wz",
+          "q": "Transformed area of compression steel is equal to:",
+          "opts": [
+            "(1.5m − 1) Asc",
+            "1.5m · Asc",
+            "m Ast",
+            "σst / m"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjof4kd",
+          "q": "Depth of NA for a doubly reinforced section is 20 cm. The compression steel is placed at 40 mm below the compression edge. If the maximum compressive stress in concrete is 5 N/mm² and m = 15, the stress in compression steel is:",
+          "opts": [
+            "5 MPa",
+            "4 MPa",
+            "3 MPa",
+            "None of the above"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjg150v",
+          "q": "If a T-beam is continuous over more than two supports, the beam at the intermediate support shall be designed as:",
+          "opts": [
+            "T-beam",
+            "L-beam",
+            "Singly reinforced",
+            "Doubly reinforced"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjyonq8",
+          "q": "Pick the incorrect assumption regarding elastic theory of RCC structures:",
+          "opts": [
+            "A section which is plane before bending remains plane after bending",
+            "All tensile stresses are taken by reinforcement and none by concrete, except where specifically permitted",
+            "The modular ratio m has the value of 280/3σcbc",
+            "The compressive stress due to direct compression in concrete in N/mm² is the allowable"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj7w719",
+          "q": "Modular ratio of M20 concrete is:",
+          "opts": [
+            "15.33",
+            "19.33",
+            "13.33",
+            "15.00"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjcx1wd",
+          "q": "The permissible bending stress for M15 concrete in MPa is:",
+          "opts": [
+            "5.0",
+            "7.0",
+            "10.0",
+            "15.0"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjycda3",
+          "q": "Factor of safety for reinforcing steel in elastic method is:",
+          "opts": [
+            "1.5",
+            "3.0",
+            "1.67",
+            "1.78"
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjol5my",
+          "q": "The permissible shear stress in a flexural member of mild steel is:",
+          "opts": [
+            "140 MPa",
+            "230 MPa",
+            "190 MPa",
+            "115 MPa"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj2xp6v",
+          "q": "In a concrete structure, the ratio of permissible stress in bending compression to permissible stress in direct compression is:",
+          "opts": [
+            "Less than 1.0",
+            "Between 1.5 and 2.0",
+            "Between 1.5 and 2.0",
+            "Greater than 2.0"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjy7rak",
+          "q": "If the modular ratio is m, and the ratio of allowable stress in steel to concrete is r, the depth of critical neutral axis of the beam is (d being the effective depth):",
+          "opts": [
+            "r/(m+r) · d",
+            "m/(m+r) · d",
+            "(m+r)/m · d",
+            "None"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj83doj",
+          "q": "As compared to working stress method of design, limit state method takes concrete to:",
+          "opts": [
+            "A higher stress level",
+            "A lower stress level",
+            "Same stress level",
+            "Sometimes higher but generally lower stress level"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjnpxjl",
+          "q": "A beam section having dimensions b = 220 mm, d = 400 mm, with mild steel bars and M20 grade concrete of area of concrete 1255.6 mm², is:",
+          "opts": [
+            "Over reinforced",
+            "Under reinforced",
+            "Balanced",
+            "None"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjliir5",
+          "q": "When earthquake or wind load is taken into account, the permissible stresses in working stress method are increased by:",
+          "opts": [
+            "33.33%",
+            "25%",
+            "0.4 times the yield stress",
+            "10 MPa"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjs520a",
+          "q": "In a rectangular single reinforced RCC beam, maximum shear stress occurs:",
+          "opts": [
+            "At the top of the beam",
+            "At the bottom of the beam",
+            "At the NA",
+            "None of the above"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj6ha82",
+          "q": "Distribution of shear stress over a rectangular RC section of a beam follows:",
+          "opts": [
+            "Circular curve",
+            "Straight line",
+            "Parabolic curve till NA",
+            "An elliptical curve"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pju47xa",
+          "q": "Shear span is defined as the zone where:",
+          "opts": [
+            "B.M is zero",
+            "S.F is zero",
+            "S.F is constant",
+            "B.M is constant"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj4bjx5",
+          "q": "Failure of RCC beam due to shear can only occur on account of:",
+          "opts": [
+            "Diagonal compression",
+            "Diagonal tension",
+            "Web compression",
+            "None of these"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj7k082",
+          "q": "The percentage of minimum shear reinforcement as per IS 456-2000 using mild steel is:",
+          "opts": [
+            "0.12",
+            "0.15",
+            "0.183",
+            "0.30"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj0syz4",
+          "q": "Minimum shear reinforcement in beams is provided in the form of stirrups to:",
+          "opts": [
+            "Resist shear force due to live load",
+            "Resist the effect of shrinkage of concrete",
+            "Resist principal tension",
+            "Resist shear cracks at the bottom of the beam"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjj0rpu",
+          "q": "Diagonal tension reinforcement is provided in a beam as:",
+          "opts": [
+            "Longitudinal bars",
+            "Bent up bars",
+            "Helical reinforcement",
+            "90° bend at the bend of main bars"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjliocy",
+          "q": "Diagonal compression failure occurs when:",
+          "opts": [
+            "τv > τc",
+            "τv > τc,max",
+            "τv < τc",
+            "τv < τc,max"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjlbn7c",
+          "q": "Diagonal tension failure occurs:",
+          "opts": [
+            "If shear force is dominant compared to bending moment at supports",
+            "If bending moment is dominant compared to shear force",
+            "Both (a) and (b)",
+            "Neither (a) nor (b)"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj1wga0",
+          "q": "Flexural shear cracks occur when:",
+          "opts": [
+            "Moment is dominant to shear force",
+            "Shear force is dominant compared to bending moment",
+            "Both (a) and (b)",
+            "Neither (a) nor (b)"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj0ao3y",
+          "q": "An RCC beam is designed for uniformly distributed load causing compression in the supporting column. The critical section for shear is located at:",
+          "opts": [
+            "d/3 from the face of the support",
+            "d from the face of the support",
+            "d/2 from the face of the support",
+            "None of these"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj8tkon",
+          "q": "How shear strength be ensured in a beam?",
+          "opts": [
+            "By providing binding wire on remaining bars",
+            "By providing HYSD bars instead of mild steel bars",
+            "By providing rounded aggregates",
+            "By providing stirrups"
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjzzfjm",
+          "q": "If the nominal shear stress τv at a section does not exceed the permissible shear stress τc, then:",
+          "opts": [
+            "Minimum shear reinforcement is still provided",
+            "Shear reinforcement is provided to resist the nominal shear stress",
+            "No shear reinforcement is provided",
+            "Shear reinforcement is provided for the difference of the two"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjlaxdg",
+          "q": "Shear strength of concrete in an RC beam is a function of: 1. Compressive strength of concrete 2. % of shear reinforcement 3. % of longitudinal reinforcement in tension in the section 4. % of total longitudinal reinforcement in the section",
+          "opts": [
+            "1, 2 & 4",
+            "1, 2 & 3",
+            "Only 1 & 3",
+            "Only 1 & 4"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjdkxfb",
+          "q": "The permissible shear stress in concrete for beams without shear reinforcement depends upon:",
+          "opts": [
+            "% of tension reinforcement",
+            "Grade of concrete",
+            "Both of the above",
+            "None of the above"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjvsz7e",
+          "q": "When nominal shear stress in a beam is less than shear resistance of the RCC beam, minimum shear reinforcement is provided as per:",
+          "opts": [
+            "Asv / (bsv) = 0.4 / (0.87 fy)",
+            "Asv / (bsv) = 0.45 / fy",
+            "Asv / (bsv) = 0.45 / fy",
+            "Asv / (bsv) = 0.45 / (0.87 fy)"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjkp2gz",
+          "q": "The calculated spacing of vertical stirrups in a beam as per IS 456-2000 is: 1. < 0.75d 2. < 300 mm 3. < Asv fy / (0.4 b) 4. > 60 mm",
+          "opts": [
+            "1 & 3",
+            "1, 2 & 4",
+            "1 & 2",
+            "1, 3 & 4"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj0gi91",
+          "q": "Adoptable maximum spacing between vertical stirrups in an RCC beam with effective depth of 300 mm is:",
+          "opts": [
+            "300 mm",
+            "275 mm",
+            "250 mm",
+            "225 mm"
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjzpjpc",
+          "q": "Transformed area of tension steel is equal to: (same as Doubly Reinforced WSM Q6)",
+          "opts": [
+            "(1.5m − 1) Asc",
+            "1.5m · Asc",
+            "m Ast",
+            "σst / m"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjd2oem",
+          "q": "Transformed area of compression steel is equal to: (same as Doubly Reinforced WSM Q7)",
+          "opts": [
+            "(1.5m − 1) Asc",
+            "1.5m · Asc",
+            "m Ast",
+            "σst / m"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pji6vv2",
+          "q": "An RCC beam of 200 mm × 300 mm (effective) is subjected to a factored shear force 30 kN. The maximum nominal shear stress in N/mm² as per present code is:",
+          "opts": [
+            "0.5",
+            "0.55",
+            "0.75",
+            "None of these"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjkvx4z",
+          "q": "A rectangular beam of 200 mm × 300 mm (effective) is subjected to an ultimate shear force of 50 kN. The permissible shear stress is 0.2 N/mm². The design shear force in kN is:",
+          "opts": [
+            "12",
+            "38",
+            "50",
+            "None of these"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj97vjz",
+          "q": "A reinforced concrete beam of 10 m effective span and 1 m effective depth is supported on 500 mm × 500 mm columns. If the total uniformly distributed load on the beam is 10 MN/m, the design shear force for the beam is:",
+          "opts": [
+            "50 MN",
+            "47.5 MN",
+            "37.5 MN",
+            "43 MN"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj8viqx",
+          "q": "A T-beam of flange width 1000 mm, web width 230 mm and depth 450 mm is subjected to a shear force of 46 kN. The nominal shear stress in the beam in N/mm² is (effective cover = 50 mm):",
+          "opts": [
+            "0.50",
+            "0.115",
+            "0.440",
+            "None of these"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjjqzvv",
+          "q": "Bond between steel and concrete ensures:",
+          "opts": [
+            "Stress compatibility",
+            "Strain compatibility",
+            "Both (a) and (b)",
+            "None of the above"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjxjcq4",
+          "q": "The bond resistance of plain mild steel bars may be primarily due to: 1. Pure adhesive resistance 2. Frictional resistance 3. Mechanical resistance",
+          "opts": [
+            "1 & 2 only",
+            "1 & 3 only",
+            "1 only",
+            "All the above"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjc87qs",
+          "q": "When a reinforced concrete structure is loaded, the resistance first broken is:",
+          "opts": [
+            "Pure adhesive resistance",
+            "Mechanical resistance",
+            "Frictional resistance",
+            "None of the above"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjy8t31",
+          "q": "The bond strength between steel reinforcement and concrete is affected by:",
+          "opts": [
+            "Type of reinforcement",
+            "Grade of concrete",
+            "Shrinkage of concrete",
+            "All of the above"
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj66j4w",
+          "q": "In a reinforced concrete member, the best way to ensure adequate bond is:",
+          "opts": [
+            "To provide minimum number of larger diameter bars",
+            "To provide large number of smaller diameter bars",
+            "To increase the cover for reinforcement",
+            "To provide additional stirrups"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjd2hao",
+          "q": "The bond stress acting parallel to the reinforcement on the interface between bar and concrete is:",
+          "opts": [
+            "Shear stress",
+            "Local stress",
+            "Flexural stress",
+            "Bearing stress"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjt41nq",
+          "q": "The main reason for providing a certain minimum number of reinforcing bars at a support in a simply supported beam is to resist in that zone:",
+          "opts": [
+            "Compressive stress",
+            "Shear stress",
+            "Bond stress",
+            "Tensile stress"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjbh2fl",
+          "q": "When HYSD bars are used in place of mild steel bars in a beam, the bond strength:",
+          "opts": [
+            "Does not change",
+            "Increases",
+            "Decreases",
+            "Becomes zero"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjefjh0",
+          "q": "The design bond stress for deformed bars in compression is 3.0 MPa. The corresponding bond stress for the same bars in tension is:",
+          "opts": [
+            "1.5 MPa",
+            "3.75 MPa",
+            "4.5 MPa",
+            "2.4 MPa"
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj1cjr4",
+          "q": "IS code checks the safety of a beam against bond primarily by considering:",
+          "opts": [
+            "Flexural bond",
+            "Anchorage bond",
+            "Both (a) and (b)",
+            "None of the above"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjmp5y7",
+          "q": "If a member fails in bond, steel bond resistance can be improved by using:",
+          "opts": [
+            "Small diameter but more bars",
+            "Large diameter but less number of bars",
+            "No relation with bar diameter",
+            "None of the above"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjv5ai0",
+          "q": "The length of bar beyond theoretical cut-off point shall be:",
+          "opts": [
+            "Anchorage length",
+            "Development length",
+            "Bond length",
+            "Dowel length"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjtbibi",
+          "q": "For a bar of diameter d, the anchorage value of a hook is:",
+          "opts": [
+            "2d",
+            "4d",
+            "8d",
+            "16d"
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjxnvpz",
+          "q": "For bars in tension, a standard hook has an anchorage value equivalent to a straight length of:",
+          "opts": [
+            "8Ø",
+            "12Ø",
+            "16Ø",
+            "28Ø"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjv44le",
+          "q": "A bar is bent into an angle of 90°. The anchorage value is:",
+          "opts": [
+            "Zero",
+            "4 times its diameter",
+            "8 times its diameter",
+            "16 times its diameter"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj6syev",
+          "q": "For full anchorage, stirrups should extend beyond the bend by _ _ _ _ times the bar diameter when bent at 135°:",
+          "opts": [
+            "4Ø",
+            "6Ø",
+            "8Ø",
+            "12Ø"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjsx2g2",
+          "q": "Development length of a deformed bar as per IS 456 in limit state design is:",
+          "opts": [
+            "Ø·σs / (4.5 × τbd)",
+            "Ø·σs / (5 × τbd)",
+            "Ø·σs / (4 × τbd)",
+            "Ø·σs / (8.0 × τbd)"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjvgcwi",
+          "q": "For M15 grade concrete and Fe 415 steel, the development length in tension is _ _ _ _ times the bar diameter:",
+          "opts": [
+            "68.5",
+            "58",
+            "55",
+            "154"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjqbbsz",
+          "q": "The development length in compression for a 20 mm deformed Fe 415 bar in M25 concrete, with design bond stress 1.40 N/mm², is:",
+          "opts": [
+            "1489 mm",
+            "1289 mm",
+            "806 mm",
+            "645 mm"
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjsbnbq",
+          "q": "The lap length for bars in bending tension shall not be less than:",
+          "opts": [
+            "Ld or 30Ø",
+            "2 Ld or 30Ø",
+            "Ld or 24Ø",
+            "Ld or 24Ø"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjozd7l",
+          "q": "The lap length in compression is not less than:",
+          "opts": [
+            "Ld or 30Ø",
+            "2 Ld or 30Ø",
+            "Ld or 24Ø",
+            "Ld or 24Ø"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj9iak6",
+          "q": "Bars of diameter _ _ _ _ should not be spliced but should be welded:",
+          "opts": [
+            "25 mm",
+            "32 mm",
+            "36 mm",
+            "Greater than 36 mm"
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjp7yu6",
+          "q": "The splicing of reinforcement in flexural members will be governed when:",
+          "opts": [
+            "BM is 10% of the MR",
+            "SF is zero",
+            "BM is less than 50% of MR",
+            "BM is zero"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjrb8oz",
+          "q": "The distance between theoretical cut-off point and actual cut-off point in curtailment of reinforcement of an RC beam should not be less than:",
+          "opts": [
+            "Development length",
+            "12 × diameter of bar or effective depth, whichever is greater",
+            "48 × diameter of bar or effective length, whichever is greater",
+            "30 × diameter of bar or effective length, whichever is greater"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjocmwj",
+          "q": "A bar of 10 mm diameter is embedded in concrete for 10 cm. Maximum load it can take if bond stress is not to exceed 0.6 N/mm²:",
+          "opts": [
+            "1.5 kN",
+            "1.9 kN",
+            "2.0 kN",
+            "2.5 kN"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjnnvd4",
+          "q": "Basic value of span to effective depth ratio for continuous beams is:",
+          "opts": [
+            "7",
+            "20",
+            "26",
+            "32"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjtewzb",
+          "q": "Deflection can be controlled by using the appropriate:",
+          "opts": [
+            "Aspect ratio",
+            "Modular ratio",
+            "Span-depth ratio",
+            "Water-cement ratio"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjk48ho",
+          "q": "The minimum effective depth of a RC beam of 15 m simple span for deflection control is:",
+          "opts": [
+            "0.75 m",
+            "1.125 m",
+            "1.25 m",
+            "1.5 m"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjglptt",
+          "q": "A cantilever slab is of span 1.4 m. The thickness required from serviceability criteria is:",
+          "opts": [
+            "200 mm",
+            "170 mm",
+            "150 mm",
+            "1000 mm"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjokmr2",
+          "q": "A simply supported beam has an effective span of 16 m. The limiting span to effective depth ratio as per IS 456-2000 is:",
+          "opts": [
+            "26",
+            "20",
+            "12.5",
+            "7"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjuqoeg",
+          "q": "A simply supported beam of effective span 4 m. Minimum deflection with modification factors 1.1 and 1.2 gives effective depth:",
+          "opts": [
+            "150 mm",
+            "200 mm",
+            "115 mm",
+            "60 mm"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj28z6k",
+          "q": "The ratio of span to total depth for a simply supported two-way slab of short span less than 3.5 m, loading up to 3 kN/m², using deformed steel is:",
+          "opts": [
+            "35",
+            "28",
+            "40",
+            "22"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj54pje",
+          "q": "For a continuous slab of 3 m × 3.5 m, the minimum overall depth to satisfy vertical deflection limits is:",
+          "opts": [
+            "120 mm",
+            "100 mm",
+            "75 mm",
+            "50 mm"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj068fl",
+          "q": "As tension steel increases, the deflections:",
+          "opts": [
+            "Increase",
+            "Decrease",
+            "Don't change",
+            "Are independent of tension steel"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjsf0re",
+          "q": "As compression steel increases, the deflections:",
+          "opts": [
+            "Increase",
+            "Decrease",
+            "Don't change",
+            "Are independent of tension steel"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj74kal",
+          "q": "The Young's modulus to determine creep deflection is:",
+          "opts": [
+            "Effective modulus Ece",
+            "Short term modulus Ec",
+            "Modulus of steel Es",
+            "None"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjpjz9d",
+          "q": "From limiting deflection point of view, use of high strength steel in RC beam results in:",
+          "opts": [
+            "Reduction in depth",
+            "No change in depth",
+            "Increase in depth",
+            "Increase in width"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjn2bqn",
+          "q": "The maximum deflection for a beam at service condition is:",
+          "opts": [
+            "span/250",
+            "span/350",
+            "20 mm",
+            "Both (b) and (c)"
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjwhvga",
+          "q": "The maximum value of deflection including temperature, shrinkage and finishes effects, after erection of partitions, should not normally exceed:",
+          "opts": [
+            "span/250",
+            "span/350",
+            "20 mm",
+            "Both (b) and (c)"
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjutrqx",
+          "q": "The final deflection due to all effects measured from as-cast level of supports should not normally exceed:",
+          "opts": [
+            "span/350",
+            "span/250",
+            "span/350 or 20 mm, whichever is less",
+            "5/384 of span"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjam04r",
+          "q": "In limit state design of serviceability, the deflection after erection of partitions and finishes is restricted to:",
+          "opts": [
+            "span/350",
+            "span/250",
+            "span/325",
+            "span/150"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjd01f2",
+          "q": "The maximum permissible deflection in a continuous beam of span 7.35 m after erection of partition walls is:",
+          "opts": [
+            "40 mm",
+            "20 mm",
+            "26 mm",
+            "28.2 mm"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj5v53i",
+          "q": "Maximum spacing of main steel in a slab is restricted from _ _ _ _ criteria:",
+          "opts": [
+            "Crack width",
+            "Deflection",
+            "Creep",
+            "Temperature"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjyfldu",
+          "q": "The minimum tension steel in RC beam needs to be provided to:",
+          "opts": [
+            "Prevent sudden failure",
+            "Arrest crack width",
+            "Control excessive deflection",
+            "Prevent surface hair cracks"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjgei24",
+          "q": "Creep strains are caused due to:",
+          "opts": [
+            "DL only",
+            "LL only",
+            "Both DL and LL",
+            "Independent of load"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjsia4r",
+          "q": "Shrinkage deflection in rectangular beams and slabs can be eliminated by putting:",
+          "opts": [
+            "Compression steel equal to tensile steel",
+            "Compression steel more than tensile steel",
+            "Compression steel less than tensile steel",
+            "Compression steel 25% more than tensile steel"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj93st1",
+          "q": "The crack pattern at failure due to torsion is:",
+          "opts": [
+            "Vertical",
+            "Diagonal at ends",
+            "Spiral",
+            "Circular"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjti1ju",
+          "q": "Compatibility torsion occurs in:",
+          "opts": [
+            "Edge beams",
+            "Grid system",
+            "Canopy beams",
+            "Both (a) and (b)"
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjyduj1",
+          "q": "Which section of equal cross-section area resists torsional moment of an RCC beam more efficiently?",
+          "opts": [
+            "An unsymmetrical I-section",
+            "A box section",
+            "A solid rectangular section",
+            "A symmetrical I-section"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj3vhq4",
+          "q": "The transverse torsional reinforcement in RCC beams shall be provided as:",
+          "opts": [
+            "Vertical stirrups",
+            "Inclined stirrups",
+            "Bent up bars",
+            "All of the above"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjg0yqr",
+          "q": "The minimum number of torsional longitudinal reinforcement bars in RCC beams is:",
+          "opts": [
+            "2",
+            "3",
+            "4",
+            "Any of the above"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjyzgo4",
+          "q": "Side face reinforcement for a rectangular beam under torsion is provided if overall depth exceeds _ _ _ _ mm:",
+          "opts": [
+            "450",
+            "750",
+            "500",
+            "More than the depth of flange"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjh207s",
+          "q": "Equivalent shear Ve is given by:",
+          "opts": [
+            "Vu + 1.6 Tu/b",
+            "Vu + 1.7 Tu/b",
+            "Vu + (1 + D/b)/1.7",
+            "None"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj2z6f6",
+          "q": "Equivalent bending moment due to torsional moment Tu is given by:",
+          "opts": [
+            "Tu(1 + d/b)/1.7",
+            "1.6 × Tu / b",
+            "Tu(1 + D/b)/1.7",
+            "1.6 × Tu / D"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj9snz5",
+          "q": "Longitudinal compression steel shall be designed for a beam subjected to torsion if:",
+          "opts": [
+            "Mt = Mu",
+            "Mt < Mu",
+            "Mt > Mu",
+            "Mt = 0"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjohcnf",
+          "q": "Torsional design need not be done if: 1. Torsional stiffness is not considered in analysis 2. For equilibrium torsion 3. Compatibility torsion Which statements are correct?",
+          "opts": [
+            "1, 2 & 3",
+            "1 & 2",
+            "2 & 3",
+            "1 & 3"
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjoiazi",
+          "q": "The value of τve ≤ τc in a section subjected to torsion means:",
+          "opts": [
+            "Torsion design is a must",
+            "Torsion design is not a must",
+            "The beam fails by diagonal compression failure",
+            "Shear reinforcement is not required"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjrmjid",
+          "q": "If nominal shear stress τv > τc,max, the section has to be revised due to:",
+          "opts": [
+            "Diagonal torsion failure",
+            "Diagonal compression failure",
+            "Flexural shear failure",
+            "All of the above"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjf6aqi",
+          "q": "The spacing of stirrups in beams subjected to torsion shall be:",
+          "opts": [
+            "Not more than X1",
+            "Not more than (X1 + Y1)/4",
+            "300 mm",
+            "All of the above"
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjsix1j",
+          "q": "L-beams are subjected to _ _ _ _:",
+          "opts": [
+            "Primary torsion",
+            "Secondary torsion",
+            "Only bending moment",
+            "Only bending moment and shear force"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjk0gfx",
+          "q": "The torsional effect is significant in case of:",
+          "opts": [
+            "Lintel",
+            "T beam",
+            "Cantilever",
+            "L beam"
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjdebzu",
+          "q": "Beams of grid floor are subjected to _ _ _ _:",
+          "opts": [
+            "Primary torsion",
+            "Secondary torsion",
+            "Only bending moment",
+            "Only bending moment and shear force"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj0czbe",
+          "q": "A canopy beam will be subjected to _ _ _ _ type of torsion:",
+          "opts": [
+            "Primary",
+            "Secondary",
+            "Only bending moment",
+            "Only bending moment and shear force"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjmgprx",
+          "q": "Ring beam of a water tank shall be designed for _ _ _ _ torsion:",
+          "opts": [
+            "Equilibrium",
+            "Compatibility",
+            "Only bending moment",
+            "All of the above"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjqbfrj",
+          "q": "Primary torsion occurs in the case of:",
+          "opts": [
+            "A simply supported but laterally restrained beam subjected to eccentric loading along the span",
+            "The edge beam of a building frame",
+            "Shells eccentrically restrained by edge beams",
+            "A cantilever beam subjected to uniformly distributed load along the span"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj1k4an",
+          "q": "Force on a 500 mm deep, 300 mm wide beam, shear force 150 kN and torsion 30 kNm. The equivalent shear is:",
+          "opts": [
+            "180 kN",
+            "310 kN",
+            "246 kN",
+            "210 kN"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjzc3r6",
+          "q": "The isotropic slab can be: A) Rectangular slab B) Circular slab C) Square slab Which statements are correct?",
+          "opts": [
+            "A and B",
+            "B and C",
+            "A, B and C",
+            "None"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjtknv2",
+          "q": "When is an RCC roof slab designed as a two-way slab?",
+          "opts": [
+            "If the slab is continuous over two opposite edges only",
+            "If the slab is unsupported at one edge only",
+            "If the ratio of spans in two directions is greater than 2",
+            "If the ratio of spans in two directions is less than 2"
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjb61fx",
+          "q": "The thickness of slab depends on:",
+          "opts": [
+            "l/d ratio",
+            "Diameter of bar used",
+            "Spacing of reinforcement",
+            "None"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjkhsxo",
+          "q": "The minimum thickness of a flat slab as per IS 456-2000 is:",
+          "opts": [
+            "125 mm",
+            "100 mm",
+            "150 mm",
+            "200 mm"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj1vnpk",
+          "q": "As per IS 456-2000, the span to effective depth ratio of a continuous beam of span 12 m is not to be greater than:",
+          "opts": [
+            "35",
+            "26",
+            "21.67",
+            "31.20"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjak5bc",
+          "q": "Stiffness of a simply supported beam is usually satisfied if span to depth does not exceed:",
+          "opts": [
+            "7",
+            "10",
+            "20",
+            "26"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjw0801",
+          "q": "A simply supported slab of 10 m effective span, minimum effective depth to satisfy vertical deflection limits:",
+          "opts": [
+            "50 cm",
+            "75 cm",
+            "60 cm",
+            "90 cm"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj0j30v",
+          "q": "Permissible deflection value for a two-way simply supported slab with shorter span less than 3.5 m and live load less than 3 kN/m² using deformed bars:",
+          "opts": [
+            "35",
+            "28",
+            "40",
+            "32"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj1h7g0",
+          "q": "The minimum reinforcement in a reinforced slab using MS bars is:",
+          "opts": [
+            "0.1%",
+            "0.12%",
+            "0.15%",
+            "0.20%"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj565kp",
+          "q": "The minimum percentage of HYSD bars in RCC slabs is:",
+          "opts": [
+            "0.4%",
+            "0.23%",
+            "0.20%",
+            "0.12%"
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjurxd4",
+          "q": "As per codal provisions in two-way slabs, the minimum mild steel reinforcement in the edge strip is:",
+          "opts": [
+            "On the basis of minimum bending moment",
+            "Half the steel in the middle strip of the short span",
+            "Half the steel in the middle strip of the longer span",
+            "0.15% of the cross-sectional area of concrete"
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjvz9mr",
+          "q": "The minimum reinforcement in a slab takes care of:",
+          "opts": [
+            "Temperature and shrinkage stresses",
+            "Homogeneity of slab",
+            "Support to main reinforcement",
+            "All of the above"
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj7vdbm",
+          "q": "Temperature and shrinkage steel is provided in RC slabs because:",
+          "opts": [
+            "It occupies larger area",
+            "Its thickness is less",
+            "It is a main structural element",
+            "It is a flexural member"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj9mcxz",
+          "q": "The main reinforcement in RCC cantilever beam is placed at:",
+          "opts": [
+            "Top face along the span",
+            "Bottom face along the width",
+            "Top face perpendicular to width",
+            "Bottom face perpendicular to width"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjgly2s",
+          "q": "The negative reinforcement in a two-way restrained slab should be provided over:",
+          "opts": [
+            "Discontinuous edge",
+            "Continuous edge",
+            "Both (a) and (b)",
+            "None"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjrzjl9",
+          "q": "A RC slab is 75 mm thick. The maximum size of reinforcement bar that can be used is:",
+          "opts": [
+            "12 mm",
+            "10 mm",
+            "8 mm",
+            "6 mm"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjjzv6i",
+          "q": "Maximum size of reinforcement in 200 mm thick slabs is limited to:",
+          "opts": [
+            "16 mm",
+            "10 mm",
+            "25 mm",
+            "20 mm"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj6s6um",
+          "q": "The maximum diameter of bar in a 200 mm thick concrete slab is:",
+          "opts": [
+            "12 mm",
+            "16 mm",
+            "20 mm",
+            "25 mm"
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjyxuub",
+          "q": "The nominal cover for a slab with mild exposure, using 10 mm reinforcing bars, should not be less than:",
+          "opts": [
+            "30 mm",
+            "25 mm",
+            "20 mm",
+            "None"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjgc0s6",
+          "q": "A continuous slab designed according to moment coefficients given by IS 456 should be:",
+          "opts": [
+            "One way slab",
+            "Two-way slab",
+            "Any type",
+            "Two way restrained slab"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj2p354",
+          "q": "In a continuous RC beam, to obtain maximum positive span moment, the live load should be placed:",
+          "opts": [
+            "On all the spans",
+            "On alternate spans starting from the left",
+            "On spans adjacent to the spans under consideration",
+            "On spans plus alternate spans"
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjcuuj9",
+          "q": "In a two-way slab, the deflection of the slab is:",
+          "opts": [
+            "Primary function of the long span",
+            "Primary function of short span",
+            "Independent of span, short or long",
+            "Most long span but sometimes short span"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjbnw7v",
+          "q": "In a two-way slab, lifting of corners occurs due to:",
+          "opts": [
+            "Resultant shear force at the ends",
+            "Torsional moment on the slab",
+            "Resultant stress at the ends",
+            "Unbalanced moment on the slab"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjhiap4",
+          "q": "In a two-way restrained slab, torsion steel is provided at:",
+          "opts": [
+            "Top",
+            "Bottom",
+            "Both (a) and (b)",
+            "Nowhere"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjp4roq",
+          "q": "In the design of a two-way slab restrained at all edges, torsion reinforcement required is:",
+          "opts": [
+            "0.75 times the area of steel at mid-span in the same direction",
+            "0.375 times the area of steel at mid-span in the same direction",
+            "0.75 times the area of steel provided in the shorter span",
+            "None of these"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjb364k",
+          "q": "Torsional reinforcement for a corner with two continuous edges:",
+          "opts": [
+            "0.75 times mid-span steel in the same direction",
+            "0.375 times mid-span steel in the same direction",
+            "0.75 times steel in the shorter span",
+            "None of these"
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjpd75r",
+          "q": "The amount of torsional reinforcement for a two-way simply supported slab (Ast_xx = main reinforcement in shorter direction):",
+          "opts": [
+            "¾ Ast_xx",
+            "¼ Ast_xx",
+            "0.75 Ast_xx",
+            "None of these"
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjujzws",
+          "q": "The bending moment coefficients for continuous RC slabs in IS 456 are based on:",
+          "opts": [
+            "Pigeaud's method",
+            "Marcus's method",
+            "Yield line theory",
+            "Westergaard's mathematical analysis"
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjmgrb4",
+          "q": "The moment coefficients given in IS 456 for simply supported two-way slabs are based on:",
+          "opts": [
+            "Rankine-Grashoff theory",
+            "Yield line theory",
+            "Rankine-Grashoff theory with Marcus corrections",
+            "Westergaard's mathematical analysis"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjd3e9b",
+          "q": "The bending moment coefficients given in IS 456 for two-way restrained slabs are based on:",
+          "opts": [
+            "Rankine-Grashoff theory",
+            "Johansen's yield line theory",
+            "Plate theory",
+            "Westergaard's mathematical analysis"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj3b60a",
+          "q": "For maximum sagging bending moment in a given span of a multiple span beam:",
+          "opts": [
+            "Every span as well as alternate spans are loaded",
+            "Adjacent spans are loaded",
+            "Spans adjoining this span are loaded",
+            "Adjacent spans are unloaded and next spans are loaded"
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjci0y0",
+          "q": "A rectangular slab 4 m × 6 m supported on two opposite shorter edges should be designed as:",
+          "opts": [
+            "A one-way slab spanning along longer edges",
+            "A two-way slab",
+            "A one-way slab spanning along shorter edges",
+            "None of these"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjupqqy",
+          "q": "Drop are provided in flat slabs to resist:",
+          "opts": [
+            "Bending moment",
+            "Shear",
+            "Thrust",
+            "Torsion"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjqaj70",
+          "q": "The critical section for shear in a flat slab is at a distance of (d = effective depth):",
+          "opts": [
+            "Effective depth from the face of a column",
+            "d/2 from the periphery of column, capital or drop",
+            "At the drop panel of a slab",
+            "At the periphery of a column"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj91gqn",
+          "q": "For shorter storey height, cheaper formwork and better lighting, the recommended slab floor is:",
+          "opts": [
+            "T-beam slab",
+            "Two-way slab",
+            "Flat slab",
+            "Framed structure"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjvwl4v",
+          "q": "The plaster thickness of the ceiling of slabs:",
+          "opts": [
+            "Can be included in the cover to reinforcement",
+            "Should not be included in the cover",
+            "Provides nominal cover",
+            "None of the above"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj5qy6u",
+          "q": "A square slab 4 m × 4 m is simply supported with design load 12 kPa. Moment capacity required as per IS 456 (use αx = 0.062):",
+          "opts": [
+            "11.9 kN·m",
+            "15 kN·m",
+            "28 kN·m",
+            "35 kN·m"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjzzjjc",
+          "q": "A square slab 4 m × 4 m is isotropically reinforced, working load 12 kPa. Moment capacity required per yield line theory:",
+          "opts": [
+            "6 kN·m/m",
+            "8 kN·m/m",
+            "10 kN·m/m",
+            "12 kN·m/m"
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj5xg1a",
+          "q": "In a slab, 12 mm bars at 150 mm c/c are changed to 16 mm bars. The new spacing:",
+          "opts": [
+            "266.66 mm",
+            "84.37 mm",
+            "300 mm",
+            "450 mm"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj56moo",
+          "q": "In a slab, 12 mm bars at 200 mm c/c are changed to 16 mm bars. The new spacing:",
+          "opts": [
+            "266.66 mm",
+            "84.37 mm",
+            "300 mm",
+            "450 mm"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjhh4xm",
+          "q": "RC slab simply supported on all edges, 12 kN/m² UDL, 5 m × 4 m. Maximum shear force per unit length along edge BC:",
+          "opts": [
+            "16 kN",
+            "12 kN",
+            "8 kN",
+            "30 kN"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjynl5u",
+          "q": "Main reinforcement of a RC slab is 10 mm bars at 100 mm spacing. Replaced by 12 mm bars, the spacing should be:",
+          "opts": [
+            "120 mm",
+            "140 mm",
+            "144 mm",
+            "160 mm"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjmlr04",
+          "q": "The minimum number of bars in a circular RC column is:",
+          "opts": [
+            "4",
+            "6",
+            "8",
+            "10"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjmnuri",
+          "q": "In an axially loaded column, the maximum strain in concrete is not exceeding:",
+          "opts": [
+            "0.002",
+            "0.00035",
+            "0.0003",
+            "0.0035"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj3dvlt",
+          "q": "The maximum compressive strain in an RC column when the minimum strain at one edge is 0.001 should not be:",
+          "opts": [
+            "Less than 0.0035",
+            "Greater than 0.0025",
+            "Less than 0.00275",
+            "Greater than 0.00275"
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjq17v6",
+          "q": "As per IS 456-2000, all columns shall be designed for minimum eccentricity of:",
+          "opts": [
+            "5 mm",
+            "15 mm",
+            "20 mm",
+            "25 mm"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj7ure9",
+          "q": "An axially loaded square column of 300 mm, effective length 3 m. Minimum eccentricity of the axial load:",
+          "opts": [
+            "0",
+            "10 mm",
+            "16 mm",
+            "20 mm"
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjwi7pc",
+          "q": "The use of lateral ties in a column is:",
+          "opts": [
+            "To keep main reinforcement in position",
+            "To take care of shear developing due to buckling",
+            "To give confinement to concrete in the core",
+            "To increase ductility of the column"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjat44b",
+          "q": "The ratio of effective length to unsupported length of a column, when effectively held in position at both ends and restrained against rotation at one end, is:",
+          "opts": [
+            "0.8",
+            "0.65",
+            "1.20",
+            "1.00"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjfkkg5",
+          "q": "The effective length of a column in building frames as per IS 456-2000 is based on:",
+          "opts": [
+            "Wood's tables",
+            "Wresler's tables",
+            "Mohr's tables",
+            "Bresler's tables"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjg0lo0",
+          "q": "Elements normally subjected to combined bending and axial force are:",
+          "opts": [
+            "Struts in reinforced concrete members",
+            "Space truss members",
+            "Members in long span bridges",
+            "Columns in framed structures"
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjtpzf7",
+          "q": "The purpose of lateral ties in a short column is to:",
+          "opts": [
+            "Increase load carrying capacity",
+            "Avoid buckling of longitudinal bars",
+            "Facilitate construction",
+            "Increase shear strength of concrete"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjaovhs",
+          "q": "The axial load carrying capacity of a column of a given material, cross-sectional area and length is governed by:",
+          "opts": [
+            "Strength of its material only",
+            "Its flexural rigidity only",
+            "Its slenderness ratio",
+            "Both flexural rigidity and slenderness ratio"
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjqzkfg",
+          "q": "The load carrying capacity of a helically reinforced column compared to a tied column is about:",
+          "opts": [
+            "5% less",
+            "10% less",
+            "5% more",
+            "10% more"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pje41s0",
+          "q": "The allowable compressive load on a circular column with helical reinforcement is:",
+          "opts": [
+            "0.45 fck Ac + 0.87 fy Asc",
+            "0.40 fck Ac + 0.67 fy Asc",
+            "1.05(0.40 fck Ac + 0.77 fy Asc)",
+            "1.05(0.45 fck Ac + 0.87 fy Asc)"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj6j6sj",
+          "q": "A column has more cross-sectional area than required to carry the load. The minimum percentage of steel is calculated based on:",
+          "opts": [
+            "Actual area",
+            "Area required to carry the load",
+            "Area excluding clear cover",
+            "None of these"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj5v59q",
+          "q": "The maximum limit of 6% reinforcement for columns in IS 456 is based on:",
+          "opts": [
+            "Column with more reinforcement than 6% is unsafe",
+            "Column with more reinforcement will be uneconomical",
+            "More reinforcement will create difficulties in placing and compaction of concrete",
+            "None of these"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj6nu8w",
+          "q": "Which one of the following statements is correct?",
+          "opts": [
+            "Maximum longitudinal reinforcement in an axially loaded short column is 6% of cross-section",
+            "Columns with circular section are provided with transverse reinforcement of helical type only",
+            "Spacing of lateral ties cannot be more than 16 times the diameter of the tie bar",
+            "Longitudinal reinforcement need not be in contact with lateral ties"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjjlbt1",
+          "q": "The thickness of a footing at the edge should not be less than:",
+          "opts": [
+            "100 mm",
+            "150 mm",
+            "200 mm",
+            "250 mm"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj1ubhc",
+          "q": "A 5 m long square RCC column is fixed at one end and hinged at the other end, with minimum radius of gyration 100 mm. Its slenderness ratio is:",
+          "opts": [
+            "50",
+            "40",
+            "32.5",
+            "20"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjrol7n",
+          "q": "A square column of 350 mm × 350 mm reinforced with 4 bars of 25 mm and 4 bars of 16 mm. The transverse steel should be:",
+          "opts": [
+            "5 mm dia @ 240 mm c/c",
+            "6 mm dia @ 250 mm c/c",
+            "8 mm dia @ 250 mm c/c",
+            "8 mm dia @ 350 mm c/c"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjpr4o3",
+          "q": "The depth of foundation is computed by:",
+          "opts": [
+            "Rankine's formula",
+            "Coulomb's formula",
+            "Winkler's formula",
+            "Rankine-Grashoff's formula"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj2i34c",
+          "q": "Given Φ is the angle of internal friction, p is the safe bearing capacity and γ is the unit weight of soil, the minimum depth of foundation of a masonry footing is:",
+          "opts": [
+            "(p/γ)·(1 − sinΦ)/(1 + sinΦ)²",
+            "(p/γ)·(1 + sinΦ)/(1 − sinΦ)²",
+            "(p/γ)·((1 − sinΦ)/(1 + sinΦ))²",
+            "(p/γ)·((1 + sinΦ)/(1 − sinΦ))²"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj1mmnu",
+          "q": "The load from the column can be transferred to the foundation by:",
+          "opts": [
+            "Dowel bars",
+            "Column bars",
+            "Both (a) and (b)",
+            "Either (a) or (b)"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjsxi0b",
+          "q": "The factor of safety against overturning of a footing according to IS 456-2000 should not be less than:",
+          "opts": [
+            "1.5",
+            "1.4",
+            "2",
+            "1.50"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pji72uw",
+          "q": "Minimum nominal percentage longitudinal reinforcement in a concrete pedestal as per IS code:",
+          "opts": [
+            "0.40",
+            "0.20",
+            "0.15",
+            "0.10"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjumogo",
+          "q": "The minimum thickness required at the edge of a footing according to IS 456-2000:",
+          "opts": [
+            "230 mm",
+            "150 mm",
+            "100 mm",
+            "450 mm"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjbt4ik",
+          "q": "Depth of footing for an isolated column is governed by: 1. Maximum bending moment 2. Shear force 3. Punching shear",
+          "opts": [
+            "2 & 3 only",
+            "1 & 2 only",
+            "1 & 3 only",
+            "1, 2 & 3"
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj3ji7p",
+          "q": "A trapezoidal combined footing for two axially loaded columns is provided with: 1. Width of footing near heavier column restricted 2. Length of footing restricted 3. Projections beyond heavier column restricted",
+          "opts": [
+            "1 & 2",
+            "1 & 3",
+            "2 & 3",
+            "1, 2 & 3"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj75mwv",
+          "q": "The assumed design pressure below a rigid footing resting on sandy soil as per IS 456-2000 is:",
+          "opts": [
+            "Parabolic with concave towards footing base",
+            "Parabolic with convex towards footing base",
+            "Uniform",
+            "All of the above"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjae2hd",
+          "q": "Pedestal footings are used to: 1. Reduce slenderness ratio of the column 2. Increase bearing area for the column 3. Reduce the bending moment and shear forces 4. Reduce development length",
+          "opts": [
+            "1 & 2 only",
+            "1, 2, 3 & 4",
+            "4 only",
+            "1 & 4 only"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjljrxf",
+          "q": "The critical section for bending moment of a concrete footing under a masonry wall is a section at:",
+          "opts": [
+            "Face of the wall",
+            "A distance of effective depth of footing from the face of the wall",
+            "A distance of twice the width of the wall from the face of the wall",
+            "b/4 from centre line (where b is the width of wall)"
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjcwq41",
+          "q": "In a combined footing where centre of gravity coincides with resultant of loads, the stress at the base of footing from the soil will be:",
+          "opts": [
+            "Purely tensile",
+            "Purely compressive",
+            "Both tensile and compressive",
+            "None of these"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjjdesm",
+          "q": "In designing a combined footing, the net soil pressure obtained is:",
+          "opts": [
+            "Parabolic",
+            "Trapezoidal",
+            "Uniform",
+            "Non-uniform"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjdcqv1",
+          "q": "In a combined footing for two columns carrying unequal loads, the maximum hogging moment occurs at:",
+          "opts": [
+            "Inside face of the heavier column",
+            "A section having maximum shear force",
+            "A section equidistant from both the columns",
+            "A section having zero shear force"
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjt5eh7",
+          "q": "The permissible bearing stress for M20 concrete column resting on a rectangular footing in limit state design should not be more than:",
+          "opts": [
+            "10 MPa",
+            "9 MPa",
+            "11 MPa",
+            "20 MPa"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjzen3d",
+          "q": "The IS 456 was revised in:",
+          "opts": [
+            "1978",
+            "1995",
+            "2000",
+            "2016"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjv77kd",
+          "q": "The explanation of IS 456 is in:",
+          "opts": [
+            "SP-11",
+            "SP-B",
+            "SP-16",
+            "SP-20"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj7ph9o",
+          "q": "In construction terminology, RCC stands for:",
+          "opts": [
+            "Reinforced Concrete Cement",
+            "Reinforced Cement Concrete",
+            "Reused Cement Concrete",
+            "Reused Concrete Cement"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjsptjd",
+          "q": "Reinforced concrete is advantageous because of its:",
+          "opts": [
+            "Fire resistance and durability",
+            "Less maintenance cost",
+            "Monolithic character",
+            "All of these"
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjpon8e",
+          "q": "IS 456-2000 recommends providing certain minimum steel in an RCC beam to:",
+          "opts": [
+            "Ensure compression failure",
+            "Avoid rupture of concrete in case of a flexural failure",
+            "Hold the stirrups in position",
+            "Provide enough ductility to the beam"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjynnmk",
+          "q": "In the limit state design of concrete structures, the strain distribution is assumed to be:",
+          "opts": [
+            "Linear",
+            "Non-linear",
+            "Parabolic",
+            "Parabolic and rectangular"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjd0c6b",
+          "q": "In the working stress method, the stress-strain relationship of steel and concrete under working loads is taken as:",
+          "opts": [
+            "Parabolic",
+            "Logarithmic",
+            "Linear",
+            "Quadratic"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjbsl2z",
+          "q": "A structure designed on the basis of limit state method should satisfy:",
+          "opts": [
+            "Safety requirements",
+            "Serviceability requirements",
+            "Both (a) and (b)",
+            "None of these"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjd0kjr",
+          "q": "Vibration comes under the category of:",
+          "opts": [
+            "Limit state of collapse",
+            "Limit state of serviceability",
+            "Both (a) and (b)",
+            "None of these"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjgt1qh",
+          "q": "Which of the following falls under the limit state of serviceability as per IS 456-2000?",
+          "opts": [
+            "Floor vibration",
+            "Stability under live load only",
+            "Loss of equilibrium of a structure",
+            "Scaffolding for a structure"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjwgb1m",
+          "q": "In limit state design of RCC structures, the spacing of main reinforcement bars primarily controls:",
+          "opts": [
+            "Collapse",
+            "Cracking",
+            "Deflections",
+            "Durability"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjtx4kg",
+          "q": "The loads to be taken corresponding to limit states of strength, deflection and crack width are respectively:",
+          "opts": [
+            "Working load, working load and working load",
+            "Ultimate load, working load and ultimate load",
+            "Ultimate load, ultimate load and working load",
+            "Ultimate load, working load and working load"
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjm0f0u",
+          "q": "Limit state of serviceability for deflection including creep, shrinkage and temperature after erection of partitions is restricted to:",
+          "opts": [
+            "Span/150",
+            "Span/200",
+            "Span/250",
+            "Span/350"
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjxiv53",
+          "q": "The load combination for limit state of serviceability when structure is subjected to dead, live and wind load:",
+          "opts": [
+            "1.2 DL + 1.2 LL + 1.2 WL",
+            "1.5 DL + 1.5 LL + 1.5 WL",
+            "1.0 DL + 0.8 LL + 0.8 WL",
+            "1.0 DL + 1.0 LL + 1.0 WL"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj6mgqk",
+          "q": "Load combination for limit state of collapse for checking stability against overturning and sliding:",
+          "opts": [
+            "1.5 DL + 1.5 WL",
+            "1.2 DL + 1.2 WL",
+            "1.0 DL + 1.0 WL",
+            "0.9 DL + 1.5 WL"
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjag6x9",
+          "q": "Modulus of elasticity for steel as per IS 456-1978 is:",
+          "opts": [
+            "2 × 10⁶ N/cm²",
+            "200 kN/mm²",
+            "200 kN/cm²",
+            "20 kN/cm²"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj307zg",
+          "q": "The partial factor of safety for concrete as per IS 456-2000 is:",
+          "opts": [
+            "1.5",
+            "1.15",
+            "1.25",
+            "0.87"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjo7r7o",
+          "q": "The partial factor of safety for steel is:",
+          "opts": [
+            "1.5",
+            "1.15",
+            "2.0",
+            "2.50"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjnby7c",
+          "q": "In limit state design of RC structures, the partial safety factors for strength of concrete and steel are:",
+          "opts": [
+            "1.50 & 1.20 respectively",
+            "3.00 & 1.50 respectively",
+            "1.5 & 1.15 respectively",
+            "2.50 & 1.50 respectively"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj0gqax",
+          "q": "Partial safety factor for dead load in the load combination DL + WL is usually:",
+          "opts": [
+            "0.9",
+            "1.50",
+            "1.15",
+            "None of these"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjimjug",
+          "q": "As per IS 456-2000, the partial safety factor for loads in case of limit state of collapse when dead load and live load are taken into account is:",
+          "opts": [
+            "0.9",
+            "1.20",
+            "1.50",
+            "1.00"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj16y7p",
+          "q": "Factor of safety for concrete and steel in the working stress method are respectively:",
+          "opts": [
+            "3, 1.5",
+            "2, 1.85",
+            "2.5, 1.20",
+            "None of these"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj0x8m8",
+          "q": "The factor of safety for:",
+          "opts": [
+            "Steel and concrete are same",
+            "Steel is lower than that of concrete",
+            "Steel is higher than that of concrete",
+            "No relation"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjncll8",
+          "q": "In working stress design, the factor of safety is applied on:",
+          "opts": [
+            "Ultimate stress",
+            "Yield stress",
+            "Stress at elastic limit",
+            "None of these"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pju66ci",
+          "q": "The characteristic strength of a concrete is defined as the compressive strength below which not more than:",
+          "opts": [
+            "10% of results fail",
+            "5% of results fail",
+            "3% of results fail",
+            "1% of results fail"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjnvj9v",
+          "q": "The term \"Characteristic Load\" means the load value that has X percent probability of not being exceeded during the life of the structure, where X is:",
+          "opts": [
+            "85",
+            "97",
+            "92.5",
+            "95"
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjurxuk",
+          "q": "Creep coefficient may be defined as:",
+          "opts": [
+            "Ultimate creep strain / elastic strain",
+            "Ultimate creep stress / elastic stress",
+            "Ultimate creep elongation / elastic elongation",
+            "None of these"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjjivvf",
+          "q": "The ratio of ultimate creep strain to elastic strain is known as:",
+          "opts": [
+            "Creep modulus",
+            "Creep coefficient",
+            "Creep-strain ratio",
+            "Tertiary creep"
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjkd8kh",
+          "q": "Creep strain is:",
+          "opts": [
+            "Caused due to dead load only",
+            "Caused due to live load only",
+            "Caused due to cyclic load only",
+            "Independent of load"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj325qk",
+          "q": "The creep coefficient when the loading is done after one year is:",
+          "opts": [
+            "2.2",
+            "1.6",
+            "1.1",
+            "None of these"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjedwub",
+          "q": "Less creep will be in:",
+          "opts": [
+            "RCC member",
+            "PCC member",
+            "PSC member",
+            "All of these"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj241d6",
+          "q": "In RCC structures, which of the following are independent of the applied load? i) Elastic strain ii) Creep strain iii) Drying shrinkage strain iv) Carbonation shrinkage",
+          "opts": [
+            "(i) and (ii)",
+            "(ii) and (iii)",
+            "(iii) and (iv)",
+            "(i) and (iv)"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj4yvj2",
+          "q": "Modulus of rigidity may be defined as the ratio of:",
+          "opts": [
+            "Linear stress to lateral strain",
+            "Lateral strain to linear strain",
+            "Linear stress to linear strain",
+            "Shear stress to shear strain"
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjcnmsf",
+          "q": "When a body is subjected to three mutually perpendicular stresses of equal intensity, the ratio of direct stress to volumetric strain is known as:",
+          "opts": [
+            "Young's modulus",
+            "Modulus of rigidity",
+            "Bulk modulus",
+            "Poisson's ratio"
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj8ym0w",
+          "q": "Modulus of rupture of concrete is a measure of:",
+          "opts": [
+            "Flexural tensile strength",
+            "Direct tensile strength",
+            "Compressive strength",
+            "Split tensile strength"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjsfpsv",
+          "q": "Ratio of modulus of elasticity of steel to concrete is:",
+          "opts": [
+            "Modular ratio",
+            "Poisson's ratio",
+            "Both (a) and (b)",
+            "None of these"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjx058h",
+          "q": "The modular ratio in compression zone is:",
+          "opts": [
+            "More than tension zone",
+            "Less than tension zone",
+            "Depends on condition",
+            "Can be less or more"
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj1f8k2",
+          "q": "A higher modular ratio means:",
+          "opts": [
+            "higher compressive strength of concrete",
+            "lower compressive strength",
+            "higher tensile strength of steel",
+            "lower tensile strength of steel."
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjjaazo",
+          "q": "Higher modular ratio results in:",
+          "opts": [
+            "decrease in cross-sectional area",
+            "increase in quantity of steel in the section",
+            "increase in weight of concrete",
+            "none."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjnm1u0",
+          "q": "The modular ratio in compression zone is more than in tension zone due to:",
+          "opts": [
+            "plateau effect",
+            "higher shrinkage",
+            "higher creep in compression zone",
+            "none."
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj5s4s5",
+          "q": "The modular ratio in compression zone is how many times that of the tension zone:",
+          "opts": [
+            "1.5",
+            "1.3",
+            "0.8",
+            "2.4."
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjuvq35",
+          "q": "The modular ratio between steel and any grade of concrete is:",
+          "opts": [
+            "270/3σcbc",
+            "380/3σcbc",
+            "280/3σcbc",
+            "385/3σcbc."
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjsxi7r",
+          "q": "The expression m = 280/3σcbc:",
+          "opts": [
+            "fully accounts for creep",
+            "partially accounts for long term effect such as creep",
+            "does not account for creep",
+            "is same as modulus of elasticity based."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjj2d4j",
+          "q": "Permissible stress σcbc as per IS 456-2000 for M20 is:",
+          "opts": [
+            "5 N/mm²",
+            "7 N/mm²",
+            "8.5 N/mm²",
+            "10 N/mm²."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjy7q8o",
+          "q": "If permissible compressive stress in bending for M20 is 7 N/mm², the modular ratio is:",
+          "opts": [
+            "18.66",
+            "13.33",
+            "10.98",
+            "9.33."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjthkk5",
+          "q": "Modular ratio m for M25 grade concrete is:",
+          "opts": [
+            "18.66",
+            "13.33",
+            "10.98",
+            "9.33."
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjxta38",
+          "q": "Proof stress of high tensile wires is measured at:",
+          "opts": [
+            "7% residual strain",
+            "0.4% residual strain",
+            "0.2% residual strain",
+            "0.1% residual strain."
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj7jd3e",
+          "q": "Characteristic strength of cold deformed bars is determined at:",
+          "opts": [
+            "0.1% strain",
+            "2% strain",
+            "ultimate strain",
+            "none of the above."
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjvcboj",
+          "q": "The design yield stress of steel according to IS 456-2000 is:",
+          "opts": [
+            "0.57 fy",
+            "0.87 fy",
+            "0.78 fy",
+            "none."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjfyog3",
+          "q": "For flexure members, the strain in reinforcing bars under tension at ultimate stress shall not be less than:",
+          "opts": [
+            "fy/(1.15 Es)",
+            "0.002 + fy/(1.15 Es)",
+            "fy/Es",
+            "fy/Es + 0.002."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjqn2z8",
+          "q": "Minimum yield strength (MPa) of Fe 500 steel used as reinforcement:",
+          "opts": [
+            "550",
+            "500",
+            "415",
+            "250."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj01trh",
+          "q": "The minimum 0.2% proof stress (N/mm²) of Fe 500D steel:",
+          "opts": [
+            "510",
+            "500",
+            "475",
+            "450."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjnoyhm",
+          "q": "Steel is termed Fe 415 when its value is:",
+          "opts": [
+            "permissible stress 415 N/mm²",
+            "proof stress 415 N/mm²",
+            "ultimate stress 415 N/mm²",
+            "characteristic strength 415 N/mm²."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pja9we0",
+          "q": "Minimum percentage of tension reinforcement in an RCC beam:",
+          "opts": [
+            "0.85/fy",
+            "0.40",
+            "0.4/fy",
+            "4."
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjx9llj",
+          "q": "The minimum tension reinforcement in a beam should not be less than:",
+          "opts": [
+            "Ast/bd = 0.85/fy",
+            "0.47/Ast = fy/√3 fck",
+            "0.85/Ast = fy/√3 fck",
+            "0.45/Ast = fy/√3 fck."
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pja2ekh",
+          "q": "High tensile steel cannot be employed in RC construction because: i) it will cause cracks; ii) lower ductility; iii) no well-defined yield point; iv) its full strength cannot be utilized. Correct statements:",
+          "opts": [
+            "i & ii",
+            "ii & iii",
+            "iii & iv",
+            "i & iv."
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj0565w",
+          "q": "A steel bar of 5 mm is heated from 15°C to 40°C and is free to expand. The bar will induce:",
+          "opts": [
+            "no stress",
+            "shear stress",
+            "tensile stress",
+            "compressive stress."
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjwja3c",
+          "q": "A large value of percentage elongation of steel becomes meaningful at limit state of collapse because it ensures:",
+          "opts": [
+            "differential settlement is accommodated",
+            "excessive forces are resisted without snapping",
+            "high safety against collapse is inevitable",
+            "desired rotation capacity is available at joints."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj6buni",
+          "q": "For heavily reinforced concrete members (seismic structures), nominal maximum size of aggregate is:",
+          "opts": [
+            "spacing − 5 mm",
+            "clear cover − 5 mm",
+            "smaller of (a) and (b)",
+            "greater of (a) and (b)."
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjj8cdu",
+          "q": "Standard coarse aggregate as per IS 456-2000:",
+          "opts": [
+            "ennor sand",
+            "Murom",
+            "stones",
+            "hard ballast granite chips."
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj5dxzj",
+          "q": "Very fine aggregate is obtained from:",
+          "opts": [
+            "Zone I",
+            "Zone II",
+            "Zone III",
+            "Zone IV."
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj74c0j",
+          "q": "Ennor sand is a:",
+          "opts": [
+            "very coarse",
+            "medium coarse",
+            "fine",
+            "very fine."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjbn8y8",
+          "q": "Ennor sand belongs to:",
+          "opts": [
+            "Zone I",
+            "Zone II",
+            "Zone III",
+            "Zone IV."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjxoqbf",
+          "q": "For making RCC, the pH of water is restricted to a minimum of:",
+          "opts": [
+            "6",
+            "5",
+            "4",
+            "7."
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjmefm8",
+          "q": "The ratio of permissible stress in direct compression to bending compression is:",
+          "opts": [
+            "less than 1",
+            "between 1 and 1.5",
+            "between 1.5 and 2.0",
+            "greater than 2.0."
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjyga8i",
+          "q": "For under-reinforced rectangular sections: i) concrete develops allowable compressive stress; ii) concrete develops stress less than allowable; iii) steel develops allowable tensile stress; iv) steel develops stress less than allowable. Correct:",
+          "opts": [
+            "i & iii",
+            "i & iv",
+            "ii & iii",
+            "ii & iv."
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjopldu",
+          "q": "The maximum strain allowed in RC beam section is:",
+          "opts": [
+            "0.002",
+            "0.0035",
+            "0.35",
+            "0.20."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj1xdmp",
+          "q": "Ultimate bending compressive strain in RCC is:",
+          "opts": [
+            "0.003",
+            "0.0035",
+            "0.0033",
+            "0.20."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjvmogp",
+          "q": "Maximum compressive strain in concrete in axial compression is taken as:",
+          "opts": [
+            "0.002",
+            "0.0035",
+            "0.35",
+            "0.20."
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjeqoxn",
+          "q": "Approximate value of total shrinkage strain in concrete for design:",
+          "opts": [
+            "0.0001",
+            "0.0003",
+            "0.002",
+            "0.0035."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjv8ng8",
+          "q": "Approximate allowable stress in bending compression in RCC:",
+          "opts": [
+            "0.25 fck",
+            "0.33 fck",
+            "0.44 fck",
+            "0.67 fck."
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjlntb8",
+          "q": "Approximate allowable axial compressive stress under earthquake load:",
+          "opts": [
+            "0.25 fck",
+            "0.33 fck",
+            "0.44 fck",
+            "0.67 fck."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pja4l0b",
+          "q": "Steel column Fe 250, base plate on M20 pedestal, bearing strength of concrete (N/mm²) in LSM per IS 456:",
+          "opts": [
+            "4.5",
+            "5.0",
+            "9.0",
+            "20."
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjfivm1",
+          "q": "According to IS 456-2000, modulus of elasticity of concrete Ec (MPa):",
+          "opts": [
+            "5700√fck",
+            "5000√fck",
+            "5700 fck",
+            "5000 fck."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj5qhrp",
+          "q": "If Ec = a√fck, value of a:",
+          "opts": [
+            "5900",
+            "5800",
+            "5700",
+            "5600."
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjdliot",
+          "q": "Tensile strength of concrete for RCC beam design:",
+          "opts": [
+            "0.7√fck",
+            "0.4√fck",
+            "0.2√f",
+            "none."
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjt7j2c",
+          "q": "Formula to estimate tensile strength from compressive strength:",
+          "opts": [
+            "0.7√fck",
+            "0.4√fck",
+            "0.8√fck",
+            "0.5√fck."
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj3ha6w",
+          "q": "Flexural tensile strength of M25 concrete as per IS 456-2000 (N/mm²):",
+          "opts": [
+            "3.5",
+            "5.0",
+            "7.0",
+            "25."
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjt1scn",
+          "q": "If compressive strength of concrete is 50 MPa, the estimated flexural strength per IS 456 is approximately:",
+          "opts": [
+            "3.6",
+            "8.1",
+            "6.4",
+            "4.9."
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjexvar",
+          "q": "Grade of concrete generally not used in RC:",
+          "opts": [
+            "M15",
+            "M20",
+            "M25",
+            "M10."
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj28jj9",
+          "q": "Minimum grade of concrete for extreme exposure (tidal zone):",
+          "opts": [
+            "M40",
+            "M20",
+            "M25",
+            "M30."
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj2dacc",
+          "q": "Minimum recommended grade of concrete for structural use per IS 456:",
+          "opts": [
+            "M30",
+            "M25",
+            "M20",
+            "M15."
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjflg53",
+          "q": "Concrete in sea water shall be at least _ _ _ _ grade for RC:",
+          "opts": [
+            "M40",
+            "M20",
+            "M25",
+            "M30."
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj7xf97",
+          "q": "RC structure along a sea coast, minimum grade:",
+          "opts": [
+            "M15",
+            "M20",
+            "M25",
+            "M30."
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjt1v5z",
+          "q": "Minimum grade of concrete for a water tank:",
+          "opts": [
+            "M30",
+            "M35",
+            "M40",
+            "M45."
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjhy0us",
+          "q": "Minimum reinforcement for walls up to 100 mm thick in water tank:",
+          "opts": [
+            "0.20%",
+            "0.30%",
+            "0.40%",
+            "0.50%."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjjpoxg",
+          "q": "Characteristic compressive strength of M30 per IS 456-2000:",
+          "opts": [
+            "3.83 MPa",
+            "5.47 MPa",
+            "21.23 MPa",
+            "30 MPa."
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjp4ggk",
+          "q": "Cubes for M25 mix tested after 7 days; strength likely:",
+          "opts": [
+            "8 MPa",
+            "17 MPa",
+            "22 MPa",
+            "none."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjiu49u",
+          "q": "Input not required for concrete mix design per the Indian method:",
+          "opts": [
+            "workability",
+            "characteristic strength",
+            "fineness modulus of sand",
+            "maximum size of aggregate."
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjep6v3",
+          "q": "Target mean strength for mix proportioning:",
+          "opts": [
+            "fck − 1.65s",
+            "fck + 1.65s",
+            "fck − 2.65s",
+            "fck + 2.65s."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj34d17",
+          "q": "Target mean strength of M30 with tolerance factor 2 and standard deviation 6 (MPa):",
+          "opts": [
+            "42",
+            "30",
+            "38",
+            "40."
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjttffm",
+          "q": "Cylinder strength is usually taken as X times cube strength; X is:",
+          "opts": [
+            "0.80",
+            "0.75",
+            "1.00",
+            "0.95."
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjdhwks",
+          "q": "Concrete in a member represented by a core test is acceptable if average equivalent cube strength of cores is at least q% of the grade strength; q is:",
+          "opts": [
+            "85",
+            "95",
+            "75",
+            "65."
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjyvmca",
+          "q": "If cube side is reduced from 15 cm to 5 cm, test results:",
+          "opts": [
+            "likely same",
+            "increased strength",
+            "reduced strength",
+            "independent of side."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjw831h",
+          "q": "Strength of cube is more than cylinder because of:",
+          "opts": [
+            "its shape",
+            "friction produced by side plates",
+            "slenderness ratio",
+            "none."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjh10b7",
+          "q": "M20 grade is approximately:",
+          "opts": [
+            "1:3:6",
+            "1:1:2",
+            "1:1.5:3",
+            "1:2:4."
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjrrcho",
+          "q": "RCC along sea coast exposed to sea water spray: exposure condition per IS 456:",
+          "opts": [
+            "very severe",
+            "mild",
+            "extreme",
+            "moderate."
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjfig2x",
+          "q": "Concrete completely immersed in sea water is considered exposed to:",
+          "opts": [
+            "severe",
+            "mild",
+            "extreme",
+            "moderate."
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj7klcq",
+          "q": "Concrete exposed to severe freezing-thawing condition is classified as:",
+          "opts": [
+            "extreme",
+            "moderate",
+            "severe",
+            "very severe."
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj4ne48",
+          "q": "Minimum cement content for M35 for very severe exposure (kg/m³):",
+          "opts": [
+            "300",
+            "320",
+            "340",
+            "360."
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjh914x",
+          "q": "Maximum free water cement ratio in severe condition for RC when aggregate size is 20 mm:",
+          "opts": [
+            "0.55",
+            "0.50",
+            "0.45",
+            "0.40."
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj6a02a",
+          "q": "Minimum grade for 20 mm nominal aggregate in severe exposure (IS 456 reaffirmed 2005):",
+          "opts": [
+            "M20",
+            "M25",
+            "M30",
+            "M35r."
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjg2kpp",
+          "q": "Minimum clear cover to main reinforcement in slab, beam, column, footing:",
+          "opts": [
+            "10, 15, 20, 25",
+            "15, 25, 40, 50",
+            "20, 25, 30, 40",
+            "20, 35, 45, 70."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjir4vl",
+          "q": "Nominal cover to rebar for very severe conditions:",
+          "opts": [
+            "60 mm",
+            "75 mm",
+            "40 mm",
+            "50 mm."
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj2vppe",
+          "q": "Nominal concrete cover for severe durability as per IS 456-2000:",
+          "opts": [
+            "45 mm",
+            "50 mm",
+            "30 mm",
+            "20 mm."
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj33nob",
+          "q": "Minimum cover for reinforced concrete member in extreme weather:",
+          "opts": [
+            "60 mm",
+            "75 mm",
+            "40 mm",
+            "50 mm."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjy95y4",
+          "q": "Nominal cover for beam should not be less than _ _ _ _ mm for moderate exposure:",
+          "opts": [
+            "45",
+            "50",
+            "30",
+            "20."
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj9equ2",
+          "q": "A 9 m slab cast on 1st of the month: props can be removed on which day:",
+          "opts": [
+            "28th",
+            "7th",
+            "21st",
+            "14th."
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjfs9uy",
+          "q": "A 8 m span beam cast today: minimum days before props removed:",
+          "opts": [
+            "28",
+            "7",
+            "21",
+            "14."
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjp1buk",
+          "q": "Minimum days to strip side formwork of RC beams:",
+          "opts": [
+            "1",
+            "5",
+            "10",
+            "14."
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj78009",
+          "q": "For fit water for concreting, IS limits are for:",
+          "opts": [
+            "sulphate and oxides",
+            "chloride and iron",
+            "sulphates and chlorides",
+            "none."
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjc2cq8",
+          "q": "Weight per meter of 22 mm diameter bar:",
+          "opts": [
+            "1.58 kg",
+            "2.98 kg",
+            "2.47 kg",
+            "3.85 kg."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj535q4",
+          "q": "Standard deviation of 40 cube samples is 3 MPa and average 30 MPa; coefficient of variation (%):",
+          "opts": [
+            "4.0",
+            "1333",
+            "1000",
+            "10."
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjgj0z6",
+          "q": "Addition of common salt to RCC can lead to:",
+          "opts": [
+            "corrosion of reinforcement",
+            "high strength",
+            "retardation of initial set",
+            "none."
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjcutcl",
+          "q": "Diagonal tension in a beam:",
+          "opts": [
+            "maximum at neutral axis",
+            "decreases below NA and increases above NA",
+            "increases below NA and decreases above NA",
+            "remains same."
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj1rgfh",
+          "q": "Factor influencing shrinkage most:",
+          "opts": [
+            "cement content",
+            "elastic modulus",
+            "total water present",
+            "all equally."
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj5zbh5",
+          "q": "Adhesion of RC is not perfect; concrete will be:",
+          "opts": [
+            "weak in compression",
+            "weak in tension",
+            "steel always overstressed",
+            "none."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjstjjt",
+          "q": "Resistance to slipping of steel bars in concrete:",
+          "opts": [
+            "adhesion",
+            "frictional",
+            "mechanical",
+            "all of the above."
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjhqzkk",
+          "q": "In framed RCC, form work removed first:",
+          "opts": [
+            "bottom of beams",
+            "bottom of roof slab",
+            "sides of beams",
+            "any of these."
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjlved7",
+          "q": "For heavily reinforced RCC, slump should be kept:",
+          "opts": [
+            "zero",
+            "less than 25 mm",
+            "more than 25 mm",
+            "none."
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjv1n0z",
+          "q": "For heavily reinforced sections, compaction factor should be:",
+          "opts": [
+            "0.80 to 0.48",
+            "0.48 to 0.88",
+            "0.88 to 0.95",
+            "greater than 0.92."
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjsnj5r",
+          "q": "If nominal shear stress τv exceeds design shear stress, reinforcement to carry shear equal to:",
+          "opts": [
+            "τv",
+            "τc",
+            "τv − τc",
+            "τv + τc."
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjfsodp",
+          "q": "Structures with marked changes in plan dimensions abruptly are provided with:",
+          "opts": [
+            "contraction joints",
+            "expansion joints",
+            "construction joints",
+            "vertical cut."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjvfhms",
+          "q": "Joints intended to create weakened planes for cracks from dimensional changes:",
+          "opts": [
+            "contraction",
+            "hinge",
+            "construction",
+            "isolation."
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjldhev",
+          "q": "Concrete mix design in India uses IS:",
+          "opts": [
+            "10262",
+            "456",
+            "373",
+            "800."
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjhszqj",
+          "q": "IS code for water tank:",
+          "opts": [
+            "IS 3370",
+            "IS 1343",
+            "IS 456",
+            "IS 13920."
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjhh5zn",
+          "q": "Ultimate design strength in RCC beams may be considered the same as:",
+          "opts": [
+            "load factor design",
+            "plastic design",
+            "limit state design",
+            "none."
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjw9zzg",
+          "q": "Design based on statical concept of safety and probability of failure:",
+          "opts": [
+            "working stress",
+            "ultimate stress",
+            "limit state design",
+            "none."
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjgazg9",
+          "q": "RC beam is assumed to be made of:",
+          "opts": [
+            "homogeneous material",
+            "heterogeneous material",
+            "radio-active material",
+            "none."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj14msg",
+          "q": "Maximum strain in concrete at outermost compression fibre in bending:",
+          "opts": [
+            "0.35",
+            "0.035",
+            "0.0035",
+            "0.002."
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjbi2q0",
+          "q": "Maximum compressive strain in concrete in axial compression per IS 456 LSM:",
+          "opts": [
+            "0.00125",
+            "0.002",
+            "0.001",
+            "0.0015."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjxberw",
+          "q": "Diagonal tension in beam:",
+          "opts": [
+            "maximum at NA",
+            "decreases below and increases above NA",
+            "increases below NA and decreases above NA",
+            "none."
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjektot",
+          "q": "Plane sections remain plane after bending is used in:",
+          "opts": [
+            "WSM only",
+            "LSM only",
+            "both WSM and LSM",
+            "none."
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjxw7f0",
+          "q": "Objective of minimum tension steel:",
+          "opts": [
+            "preventing surface hair cracking",
+            "preventing brittle failure",
+            "restrict deflection at support",
+            "arrest excessive deflection."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjwqn6w",
+          "q": "Effective depth in a singly reinforced beam measured from compression edge to:",
+          "opts": [
+            "tension edge",
+            "longitudinal central axis",
+            "NA",
+            "centre of tensile reinforcement."
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj5l3nn",
+          "q": "Tension failure in singly reinforced beam occurs in:",
+          "opts": [
+            "balanced",
+            "under reinforced",
+            "over reinforced",
+            "none."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj23uf8",
+          "q": "Steel main reinforcement in singly reinforced beam is provided in:",
+          "opts": [
+            "tensile zone",
+            "compression zone",
+            "neutral zone",
+            "shear zone."
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjdzsy4",
+          "q": "Stress in concrete reaches permissible value later than steel: beam is:",
+          "opts": [
+            "under reinforced",
+            "balanced",
+            "over reinforced",
+            "critically balanced."
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjon7vz",
+          "q": "Strain in steel reaches ultimate earlier than concrete:",
+          "opts": [
+            "balanced",
+            "under reinforced",
+            "over reinforced",
+            "all of them."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjufxoy",
+          "q": "Section where concrete is not fully stressed when steel reaches max:",
+          "opts": [
+            "under reinforced",
+            "balanced",
+            "over reinforced",
+            "critical."
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjigeqa",
+          "q": "Primary cause of flexural collapse in over-reinforced beams:",
+          "opts": [
+            "relative movement between steel and concrete",
+            "failure of bond",
+            "primary tension failure",
+            "primary compression failure."
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjot8me",
+          "q": "Material that fails first in RCC over-reinforced beams:",
+          "opts": [
+            "concrete",
+            "steel",
+            "neither",
+            "both simultaneously."
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjo5q5z",
+          "q": "Size fixed, moment of resistance less than design moment; beam designed as:",
+          "opts": [
+            "under reinforced",
+            "over reinforced",
+            "doubly reinforced",
+            "compressive failure."
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj9wlts",
+          "q": "Doubly reinforcement is provided when:",
+          "opts": [
+            "depth restricted",
+            "to reduce deflection",
+            "to reduce torsional moment",
+            "all of these."
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjh3aen",
+          "q": "Doubly reinforced section used when:",
+          "opts": [
+            "reversal of stresses",
+            "alternate loading eccentric",
+            "accidental lateral loads",
+            "all of these."
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjnld4w",
+          "q": "In analysis of doubly reinforced beam, assumption:",
+          "opts": [
+            "tension resisted by concrete only",
+            "compression by concrete only",
+            "deformations proportional to distance from NA",
+            "all of above."
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjitx3z",
+          "q": "Doubly reinforced beam less economical because:",
+          "opts": [
+            "shear reinforcement more",
+            "compressive steel under stressed",
+            "tensile steel more than balanced",
+            "concrete not fully stressed."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj4eoe3",
+          "q": "In doubly reinforced beam, max shear stress occurs:",
+          "opts": [
+            "along the centroid",
+            "along NA",
+            "between NA and tensile reinforcement",
+            "between NA and compression reinforcement."
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjcellw",
+          "q": "Best section for reversal of stresses due to seismic load where ductility is not a concern:",
+          "opts": [
+            "singly reinforced",
+            "doubly reinforced",
+            "both",
+            "none."
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjx7t7s",
+          "q": "Cantilever main reinforcement is provided:",
+          "opts": [
+            "bottom",
+            "top",
+            "both",
+            "middle."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj4dp4l",
+          "q": "Locating NA as centroidal axis in RC under flexure: true for:",
+          "opts": [
+            "WSM not LSM",
+            "linear and non-linear",
+            "elastic and plastic",
+            "elastic materials only."
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjgyzvo",
+          "q": "Failure mechanism of balanced section in WSM:",
+          "opts": [
+            "progressive",
+            "sudden",
+            "both",
+            "none."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pju2fn2",
+          "q": "Shrinkage deflection in RCC beam reduced by providing:",
+          "opts": [
+            "compression steel",
+            "tension steel",
+            "stirrups",
+            "distribution steel."
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj8567a",
+          "q": "Deflection of simply supported rectangular beam is:",
+          "opts": [
+            "directly proportional to weight",
+            "inversely proportional to weight",
+            "inversely proportional to cube of depth",
+            "directly proportional to cube of length."
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjpkehh",
+          "q": "Deflection of prismatic beam decreased by:",
+          "opts": [
+            "increasing depth",
+            "increasing span",
+            "decreasing depth",
+            "decreasing width."
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj7tk5h",
+          "q": "Deflection of RCC beam reduced per IS 456 by:",
+          "opts": [
+            "moderating w/c ratio",
+            "controlling span/depth ratio",
+            "large aspect ratio",
+            "small modular ratio."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjyre9n",
+          "q": "Basic span to effective depth ratios for simply supported and continuous beams:",
+          "opts": [
+            "20 and 26",
+            "7 and 20",
+            "26 and 20",
+            "20 and 7."
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj4thun",
+          "q": "Minimum effective depth for simply supported beam 10 m span:",
+          "opts": [
+            "50 cm",
+            "60 cm",
+            "75 cm",
+            "90 cm."
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjzkv5o",
+          "q": "Cantilever slab span to effective depth ratio should not exceed:",
+          "opts": [
+            "5",
+            "6",
+            "7",
+            "4."
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj3fyyx",
+          "q": "Simply supported RC beam of 8 m: limiting span/depth:",
+          "opts": [
+            "14",
+            "26",
+            "7",
+            "20."
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj416tv",
+          "q": "Simply supported beam 16 m effective span: limiting span/effective depth:",
+          "opts": [
+            "26",
+            "20",
+            "12.5",
+            "15."
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjpe68q",
+          "q": "Deflection after erection of partitions and finishes limited to:",
+          "opts": [
+            "span/250 or 20 mm whichever less",
+            "20 mm",
+            "span/350 or 20 mm whichever less",
+            "span/250."
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjw0d8n",
+          "q": "Total deflection in beams in buildings, including creep and shrinkage, limited to:",
+          "opts": [
+            "L/500",
+            "L/250",
+            "20 mm",
+            "5 mm."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjgxopc",
+          "q": "Final deflection measured from cast level, roof and horizontal members:",
+          "opts": [
+            "span/350",
+            "span/300",
+            "span/250",
+            "span/200."
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjk3em8",
+          "q": "Simply supported beam: depth d and breadth b; clear distance between lateral restraints should not exceed:",
+          "opts": [
+            "60b or 250b²/d, whichever less",
+            "25b or 100b²/d",
+            "60b or 100b²/d",
+            "25b or 250b²/d."
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjsnd6b",
+          "q": "Slenderness limit of cantilever beam for lateral stability:",
+          "opts": [
+            "60B",
+            "25B",
+            "100B²/d",
+            "smaller of (b) and (c)."
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj9133y",
+          "q": "A beam curved in plan is designed for:",
+          "opts": [
+            "bending and shear",
+            "bending and torsion",
+            "shear and torsion",
+            "bending, shear and torsion."
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj7mob9",
+          "q": "Deep beams are designed for:",
+          "opts": [
+            "shear only",
+            "bending moment only",
+            "both",
+            "bearing only."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjrf6mm",
+          "q": "Deformations important in deep beams compared to flexure:",
+          "opts": [
+            "shear",
+            "axial",
+            "torsion",
+            "bearing."
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjbsx4g",
+          "q": "Sections of equal area resisting torsion efficiently under WSM:",
+          "opts": [
+            "unsymmetrical",
+            "box section",
+            "solid rectangle",
+            "symmetrical I."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjoh625",
+          "q": "Simply supported RC beam deep if span to depth ratio is less than:",
+          "opts": [
+            "1.50",
+            "2.50",
+            "2.00",
+            "3.00."
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj0qbjm",
+          "q": "Continuous beam deep if effective span to overall depth below:",
+          "opts": [
+            "2.25",
+            "2.50",
+            "2.00",
+            "2.75."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjgojtu",
+          "q": "Minimum horizontal distance between two main bars:",
+          "opts": [
+            "diameter of bar or (max aggregate + 5 mm)",
+            "bar diameter + 5 mm",
+            "nominal aggregate size",
+            "either (b) or (c)."
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjlwkc4",
+          "q": "Statically indeterminate beam, LSM, limiting moment redistribution (%) per IS 456:",
+          "opts": [
+            "10",
+            "40",
+            "20",
+            "30."
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj0wfd0",
+          "q": "Limiting neutral axis depth factor Kumax in LSD depends on:",
+          "opts": [
+            "concrete grade only",
+            "steel grade only",
+            "both",
+            "none."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjpkh3x",
+          "q": "Limiting xu max/d for mild steel:",
+          "opts": [
+            "0.48",
+            "0.46",
+            "0.53",
+            "0.56."
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjje6zl",
+          "q": "Limiting depth of neutral axis for Fe 415 in LSD:",
+          "opts": [
+            "0.43d",
+            "0.45d",
+            "0.48d",
+            "0.53d."
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjdkvgx",
+          "q": "Limiting neutral axis depth of 300 × 400 mm beam with 20 mm Fe 500 bars and cover 30 mm:",
+          "opts": [
+            "300",
+            "400",
+            "220",
+            "184 mm."
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjnm899",
+          "q": "Minimum cover to main reinforcement in RCC beam:",
+          "opts": [
+            "25 mm or bar diameter",
+            "15 mm or bar diameter",
+            "25 mm or aggregate size",
+            "40 mm or bar diameter."
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjwe6ax",
+          "q": "Clear cover for RCC beam usually:",
+          "opts": [
+            "20 mm",
+            "25 mm",
+            "30 mm",
+            "35 mm."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjyyziz",
+          "q": "Maximum spacing for shear reinforcement in beam:",
+          "opts": [
+            "< 300 mm",
+            "≤ 300 mm",
+            "> 300 mm",
+            "≥ 300 mm."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjs190k",
+          "q": "Minimum compression reinforcement in beam:",
+          "opts": [
+            "4%",
+            "2%",
+            "zero",
+            "none."
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjvgks0",
+          "q": "Maximum area of reinforcement with width b, effective depth d, overall D:",
+          "opts": [
+            "0.04 bd",
+            "0.04 bD",
+            "0.05 bd",
+            "0.05 BD."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjqdla1",
+          "q": "Compression reinforcement in LSM beam design provided for:",
+          "opts": [
+            "Mu",
+            "Mu − Mu lim",
+            "Mu lim",
+            "none."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjdhxv9",
+          "q": "Percentage of steel for beams in absence of detailed design:",
+          "opts": [
+            "0.7% to 1.0%",
+            "1% to 2%",
+            "1% to 5%",
+            "0.5% to 0.8%."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjo26fe",
+          "q": "Nominal web reinforcement on faces of web of RCC beam provided if depth exceeds:",
+          "opts": [
+            "1000 mm",
+            "750 mm",
+            "2 × width",
+            "no limitation."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pji11nq",
+          "q": "Effective span of freely supported beam or slab:",
+          "opts": [
+            "distance between centres of end supports",
+            "clear distance plus effective depth",
+            "clear distance plus twice effective depth",
+            "least of (a) and (b)."
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjfr2m0",
+          "q": "Effective span for continuous beam when support width less than Lc/12:",
+          "opts": [
+            "same as simply supported",
+            "greater than simply supported",
+            "smaller",
+            "none."
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjusrow",
+          "q": "In a T-beam, breadth of rib equals width of portion of beam in:",
+          "opts": [
+            "total slab thickness with cover",
+            "compression zone",
+            "tensile zone",
+            "none."
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjxbxgp",
+          "q": "Flange width of T-beam less than:",
+          "opts": [
+            "one-third effective span",
+            "distance between centres",
+            "rib plus twelve times slab thickness",
+            "least of (a), (b), (c)."
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj1g0ud",
+          "q": "A T-beam behaves as rectangular beam of flange width if its neutral axis:",
+          "opts": [
+            "remains within flange",
+            "remains below slab",
+            "coincides with geometric centre",
+            "none."
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjspwlt",
+          "q": "Splicing of reinforcement in RCC beam can be done at a section where:",
+          "opts": [
+            "BM less than maximum BM",
+            "BM less than half of maximum BM",
+            "BM zero",
+            "shear is zero."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pju3yrr",
+          "q": "Incorrect pairing per IS 456-2000:",
+          "opts": [
+            "footing design -- punching shear",
+            "concrete cover -- durability",
+            "beams mostly without shear reinforcement (the sheet marks this as the incorrect pair)",
+            "roof slab without shear reinforcement."
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj695g6",
+          "q": "In effective flange width bf = l0/6 + bw + 6Df, l0 signifies:",
+          "opts": [
+            "effective span",
+            "distance between points of zero moment",
+            "distance between points of max moment",
+            "clear span."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjws7we",
+          "q": "Flange of isolated T-beam:",
+          "opts": [
+            "l0/(b/6) + bw",
+            "l0/(b/4) + bw",
+            "l0/(b/0.85) + bw",
+            "l0/(b/0.47) + bw."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj281s9",
+          "q": "Distance l0 in l0/(b/4) + bw:",
+          "opts": [
+            "distance between zero moment points",
+            "clear span",
+            "effective span",
+            "both (a) and (c)."
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjbtpql",
+          "q": "For continuous beams, distance between zero moment points:",
+          "opts": [
+            "0.5 × effective span",
+            "0.7 × effective span",
+            "0.25 × effective span",
+            "0.9 × effective span."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjv817k",
+          "q": "Value of l0 for continuous beam per IS 456:",
+          "opts": [
+            "0.8 leff",
+            "0.7 leff",
+            "0.5 leff",
+            "none."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjmzynw",
+          "q": "Lever arm in singly reinforced beam:",
+          "opts": [
+            "d − x",
+            "2d − x/3",
+            "d − x/3",
+            "4d − x/3."
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjkz5j6",
+          "q": "For a balanced section, the depth of NA satisfies:",
+          "opts": [
+            "mσcbc = (d−n)/n",
+            "σst/(mσcbc) = (d−n)/n",
+            "σst/(mσcbc) = (d+n)/n",
+            "mσcbc/σst = n/(d−n)."
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjpdez7",
+          "q": "Moment of resistance of singly reinforced beam:",
+          "opts": [
+            "(bc/2)(d − n/3)",
+            "(nc/2)(d − n/3)",
+            "(bnc/2)(d − n/3)",
+            "(bnc/2)(n − d/3)."
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjb1r7e",
+          "q": "Maximum moment of resistance of balanced section per Whitney:",
+          "opts": [
+            "½ σy bd²",
+            "⅓ σy bd²",
+            "¼ σy bd²",
+            "none."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj20mwo",
+          "q": "Whitney's ultimate strain of concrete:",
+          "opts": [
+            "0.03%",
+            "0.3%",
+            "3%",
+            "none."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjrz72f",
+          "q": "Stress block area in LSM for flexure:",
+          "opts": [
+            "0.36 fck Xu",
+            "0.44 fck Xu",
+            "0.46 fck Xu",
+            "0.35 fck Xu."
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj6od3w",
+          "q": "Max design stress and area of concrete stress block in singly reinforced rectangular section:",
+          "opts": [
+            "0.447 fck and 0.362 fck b Xu",
+            "0.362 fck and 0.477 fck b Xu",
+            "0.67 fck and 0.477 fck b Xu",
+            "0.87 fck and 0.362 fck b Xu."
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjm7891",
+          "q": "LSM: centre of compressive forces from outermost fibre is at:",
+          "opts": [
+            "0.57 of NA depth",
+            "0.36 of NA depth",
+            "0.42 of NA depth",
+            "none."
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjn45xv",
+          "q": "In uncracked RC columns, actual bending compressive stress:",
+          "opts": [
+            "M/(bjd²)",
+            "M/Z",
+            "P/A",
+            "M/P."
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj029on",
+          "q": "Moment of resistance of balanced section in WSM:",
+          "opts": [
+            "½ σcbc bx²",
+            "½ σcbc bd²",
+            "½ σcbc bd(1 − x/3)",
+            "½ σcbc b x (d − x/3)."
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjz2gem",
+          "q": "Singly reinforced rectangular section, depth of NA:",
+          "opts": [
+            "0.85 fck bd/fy",
+            "0.87 fy Ast/(0.36 fck bd)",
+            "0.87 fy Ast/(0.36 fck bd²)",
+            "0.87 fy Ast/(0.36 fck b)."
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj843a7",
+          "q": "Permissible steel tension 140 N/mm², depth of NA for singly reinforced balanced beam:",
+          "opts": [
+            "0.30d",
+            "0.35d",
+            "0.40d",
+            "0.56d."
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjghlvo",
+          "q": "Effective depth 400 mm, NA 180 mm below top, max concrete stress 5 N/mm², m = 18: stress in steel:",
+          "opts": [
+            "110 N/mm²",
+            "135",
+            "160",
+            "180."
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pj1krb8",
+          "q": "RCC beam 250 × 700, σst = 25, σcbc = 6.25, m = 15: depth of NA:",
+          "opts": [
+            "553 mm",
+            "423 mm",
+            "332 mm",
+            "250 mm."
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjkwc4j",
+          "q": "RCC beam 200 × 300 effective, Fe 415, M20: limiting moment:",
+          "opts": [
+            "47.88 kNm",
+            "53.28 kNm",
+            "49.68 kNm",
+            "none."
+          ],
+          "ans": 2,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjcql3r",
+          "q": "Continuous beam deep when L/D less than:",
+          "opts": [
+            "2.0",
+            "2.5",
+            "3.0",
+            "3.5."
+          ],
+          "ans": 1,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjqyl1i",
+          "q": "Combined load factor in ultimate strength design of RCC beams:",
+          "opts": [
+            "1.6",
+            "1.8",
+            "2.0",
+            "2.2."
+          ],
+          "ans": 3,
+          "explanation": "",
+          "sub": "RCC"
+        },
+        {
+          "id": "mxrn00pjpph64",
+          "q": "A T-beam can be considered rectangular of width equal to flange if its NA:",
+          "opts": [
+            "lies within flange",
+            "lies anywhere within section",
+            "outside section",
+            "junction of slab."
+          ],
+          "ans": 0,
+          "explanation": "",
+          "sub": "RCC"
+        }
+      ]
     }
   ]
 }
