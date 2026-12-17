@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "exportedAt": "2026-12-17T19:03:35.968Z",
+  "exportedAt": "2026-12-17T19:28:42.988Z",
   "topics": [
     {
       "id": "mxrn7ooia1mwc",
@@ -1545,21 +1545,6 @@
           "sub": "Limit State of Collapse, Shear"
         },
         {
-          "id": "mxrn7oojer4hk",
-          "q": "Shear span is defined as the zone where:",
-          "opts": [
-            "",
-            "M is zero",
-            "S.F is zero",
-            "S.F is constant",
-            "",
-            "M is constant"
-          ],
-          "ans": 2,
-          "explanation": "",
-          "sub": "Limit State of Collapse, Shear"
-        },
-        {
           "id": "mxrn7oojlpqx0",
           "q": "Failure of RCC beam due to shear can only occur on account of:",
           "opts": [
@@ -1621,40 +1606,6 @@
             "τv < τc,max"
           ],
           "ans": 1,
-          "explanation": "",
-          "sub": "Limit State of Collapse, Shear"
-        },
-        {
-          "id": "mxrn7oojs92z8",
-          "q": "Diagonal tension failure occurs:",
-          "opts": [
-            "If shear force is dominant compared to bending moment at supports",
-            "If bending moment is dominant compared to shear force",
-            "Both (",
-            "and (",
-            "",
-            "Neither (",
-            "nor (",
-            ""
-          ],
-          "ans": 0,
-          "explanation": "",
-          "sub": "Limit State of Collapse, Shear"
-        },
-        {
-          "id": "mxrn7oojh7rsz",
-          "q": "Flexural shear cracks occur when:",
-          "opts": [
-            "Moment is dominant to shear force",
-            "Shear force is dominant compared to bending moment",
-            "Both (",
-            "and (",
-            "",
-            "Neither (",
-            "nor (",
-            ""
-          ],
-          "ans": 0,
           "explanation": "",
           "sub": "Limit State of Collapse, Shear"
         },
@@ -1855,21 +1806,6 @@
           "sub": "Limit State of Collapse, Shear"
         },
         {
-          "id": "mxrn7oojfmq91",
-          "q": "Bond between steel and concrete ensures:",
-          "opts": [
-            "Stress compatibility",
-            "Strain compatibility",
-            "Both (",
-            "and (",
-            "",
-            "None of the above"
-          ],
-          "ans": 1,
-          "explanation": "",
-          "sub": "Bond"
-        },
-        {
           "id": "mxrn7ooj0mh7s",
           "q": "The bond resistance of plain mild steel bars may be primarily due to: 1. Pure adhesive resistance 2. Frictional resistance 3. Mechanical resistance",
           "opts": [
@@ -1972,21 +1908,6 @@
           "ans": 3,
           "explanation": "",
           "sub": "Bond"
-        },
-        {
-          "id": "mxrn7oojow1ln",
-          "q": "IS code checks the safety of a beam against bond primarily by considering:",
-          "opts": [
-            "Flexural bond",
-            "Anchorage bond",
-            "Both (",
-            "and (",
-            "",
-            "None of the above"
-          ],
-          "ans": 1,
-          "explanation": "",
-          "sub": "Bond (continued)"
         },
         {
           "id": "mxrn7ooj9i40o",
@@ -2353,36 +2274,6 @@
           "sub": "Limit State of Serviceability"
         },
         {
-          "id": "mxrn7oojbolxv",
-          "q": "The maximum deflection for a beam at service condition is:",
-          "opts": [
-            "span/250",
-            "span/350",
-            "20 mm",
-            "Both (",
-            "and (",
-            ""
-          ],
-          "ans": 3,
-          "explanation": "",
-          "sub": "Limit State of Serviceability"
-        },
-        {
-          "id": "mxrn7ooj954v9",
-          "q": "The maximum value of deflection including temperature, shrinkage and finishes effects, after erection of partitions, should not normally exceed:",
-          "opts": [
-            "span/250",
-            "span/350",
-            "20 mm",
-            "Both (",
-            "and (",
-            ""
-          ],
-          "ans": 3,
-          "explanation": "",
-          "sub": "Limit State of Serviceability"
-        },
-        {
           "id": "mxrn7ooj5hooc",
           "q": "The final deflection due to all effects measured from as-cast level of supports should not normally exceed:",
           "opts": [
@@ -2483,21 +2374,6 @@
             "Circular"
           ],
           "ans": 2,
-          "explanation": "",
-          "sub": "Limit State of Collapse, Torsion"
-        },
-        {
-          "id": "mxrn7oojyat9l",
-          "q": "Compatibility torsion occurs in:",
-          "opts": [
-            "Edge beams",
-            "Grid system",
-            "Canopy beams",
-            "Both (",
-            "and (",
-            ""
-          ],
-          "ans": 3,
           "explanation": "",
           "sub": "Limit State of Collapse, Torsion"
         },
@@ -2924,21 +2800,6 @@
           "sub": "Slabs"
         },
         {
-          "id": "mxrn7oojf3p82",
-          "q": "The negative reinforcement in a two-way restrained slab should be provided over:",
-          "opts": [
-            "Discontinuous edge",
-            "Continuous edge",
-            "Both (",
-            "and (",
-            "",
-            "None"
-          ],
-          "ans": 1,
-          "explanation": "",
-          "sub": "Slabs"
-        },
-        {
           "id": "mxrn7oojodgzx",
           "q": "A RC slab is 75 mm thick. The maximum size of reinforcement bar that can be used is:",
           "opts": [
@@ -3039,21 +2900,6 @@
             "Unbalanced moment on the slab"
           ],
           "ans": 1,
-          "explanation": "",
-          "sub": "Slabs"
-        },
-        {
-          "id": "mxrn7ooja3hpy",
-          "q": "In a two-way restrained slab, torsion steel is provided at:",
-          "opts": [
-            "Top",
-            "Bottom",
-            "Both (",
-            "and (",
-            "",
-            "Nowhere"
-          ],
-          "ans": 2,
           "explanation": "",
           "sub": "Slabs"
         },
@@ -3565,23 +3411,6 @@
           "sub": "Footings"
         },
         {
-          "id": "mxrn7oojb6gmj",
-          "q": "The load from the column can be transferred to the foundation by:",
-          "opts": [
-            "Dowel bars",
-            "Column bars",
-            "Both (",
-            "and (",
-            "",
-            "Either (",
-            "or (",
-            ""
-          ],
-          "ans": 0,
-          "explanation": "",
-          "sub": "Footings"
-        },
-        {
           "id": "mxrn7ooj461sg",
           "q": "The factor of safety against overturning of a footing according to IS 456-2000 should not be less than:",
           "opts": [
@@ -3838,36 +3667,6 @@
             "Quadratic"
           ],
           "ans": 2,
-          "explanation": "",
-          "sub": "Fundamental Concepts"
-        },
-        {
-          "id": "mxrn7oojak9ps",
-          "q": "A structure designed on the basis of limit state method should satisfy:",
-          "opts": [
-            "Safety requirements",
-            "Serviceability requirements",
-            "Both (",
-            "and (",
-            "",
-            "None of these"
-          ],
-          "ans": 2,
-          "explanation": "",
-          "sub": "Fundamental Concepts"
-        },
-        {
-          "id": "mxrn7oojajqam",
-          "q": "Vibration comes under the category of:",
-          "opts": [
-            "Limit state of collapse",
-            "Limit state of serviceability",
-            "Both (",
-            "and (",
-            "",
-            "None of these"
-          ],
-          "ans": 1,
           "explanation": "",
           "sub": "Fundamental Concepts"
         },
@@ -4210,21 +4009,6 @@
           "sub": "Fundamental Concepts"
         },
         {
-          "id": "mxrn7oojefjdt",
-          "q": "Ratio of modulus of elasticity of steel to concrete is:",
-          "opts": [
-            "Modular ratio",
-            "Poisson’s ratio",
-            "Both (",
-            "and (",
-            "",
-            "None of these"
-          ],
-          "ans": 0,
-          "explanation": "",
-          "sub": "Fundamental Concepts"
-        },
-        {
           "id": "mxrn7oojjc8f8",
           "q": "The modular ratio in compression zone is:",
           "opts": [
@@ -4507,23 +4291,6 @@
             "desired rotation capacity is available at joints."
           ],
           "ans": 1,
-          "explanation": "",
-          "sub": "Materials, Modular Ratio and Codes (sheet 1)"
-        },
-        {
-          "id": "mxrn7ooj55pb6",
-          "q": "For heavily reinforced concrete members (seismic structures), nominal maximum size of aggregate is:",
-          "opts": [
-            "spacing − 5 mm",
-            "clear cover − 5 mm",
-            "smaller of (",
-            "and (",
-            "",
-            "greater of (",
-            "and (",
-            "."
-          ],
-          "ans": 2,
           "explanation": "",
           "sub": "Materials, Modular Ratio and Codes (sheet 1)"
         },
@@ -5334,20 +5101,6 @@
           "sub": "Formwork, Curing and Mix Water"
         },
         {
-          "id": "mxrn7oojocbf1",
-          "q": "If nominal shear stress τv exceeds design shear stress, reinforcement to carry shear equal to:",
-          "opts": [
-            "τv",
-            "τc",
-            "τv − τc",
-            "τv + τ",
-            ""
-          ],
-          "ans": 2,
-          "explanation": "",
-          "sub": "Formwork, Curing and Mix Water"
-        },
-        {
           "id": "mxrn7oojlo1hs",
           "q": "Structures with marked changes in plan dimensions abruptly are provided with:",
           "opts": [
@@ -5903,20 +5656,6 @@
             "span/200."
           ],
           "ans": 2,
-          "explanation": "",
-          "sub": "Singly and Doubly Reinforced Beams, Basics (sheet 3)"
-        },
-        {
-          "id": "mxrn7ooj1nvd3",
-          "q": "Simply supported beam: depth d and breadth b; clear distance between lateral restraints should not exceed:",
-          "opts": [
-            "60b or 250b²/d, whichever less",
-            "25b or 100b²/d",
-            "60b or 100b²/d",
-            "25b or 250b²/",
-            ""
-          ],
-          "ans": 0,
           "explanation": "",
           "sub": "Singly and Doubly Reinforced Beams, Basics (sheet 3)"
         },
